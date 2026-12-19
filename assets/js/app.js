@@ -158,7 +158,6 @@ function renderFooter(site) {
         </div>
         <div class="footer-bottom">
           <span>${escapeHtml(t(site.footer.copyright))}</span>
-          <span>${escapeHtml(t(site.footer.creditNote))}</span>
         </div>
       </div>
     </footer>

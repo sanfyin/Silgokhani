@@ -62,7 +62,7 @@
       "as": "বনভাগ শোলমাৰী, নলবাৰী",
       "en": "Bonbhag Solmari, Nalbari"
     },
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Silgokhani+Than+Bonbhag+Solmari+Khukhundi+Nalbari+Assam+781340",
+    "mapsUrl": "https://maps.app.goo.gl/kpME7chF8T7YNHRv5",
     "justdialUrl": "https://www.justdial.com/Nalbari/Silgokhani-Than-Kukundi/9999P3624-3624-240406152019-Y2N8_BZDET",
     "rating": {
       "score": { "as": "৪.৫ / ৫", "en": "4.5 / 5" },
@@ -210,10 +210,6 @@
     "copyright": {
       "as": "© ২০২৬ শিলগোসাঁনী থান পৰিচালনা সমিতি • সৰ্বস্বত্ব সংৰক্ষিত",
       "en": "© 2026 Silgokhani Than Management Committee • All rights reserved"
-    },
-    "creditNote": {
-      "as": "তথ্য আপডেট কৰিবলৈ data/ ফোল্ডাৰৰ JSON ফাইল ব্যৱহাৰ কৰা হয়।",
-      "en": "Powered by editable bilingual JSON data files."
     }
   }
 }
