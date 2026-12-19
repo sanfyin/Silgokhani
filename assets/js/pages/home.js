@@ -13,7 +13,7 @@ bootstrapPage(async (site) => {
 
   main.innerHTML = `
     <section class="hero">
-      <img class="hero-bg" src="${resolvePath('images/silgokhani-than-kukundi-nalbari-temples-eIhhQ2sGfH.jpg')}" alt="${escapeHtml(t(site.siteName))}">
+      <img class="hero-bg" src="${resolvePath('assets/images/silgokhani-than-kukundi-nalbari-temples-eIhhQ2sGfH.jpg')}" alt="${escapeHtml(t(site.siteName))}">
       <div class="hero-overlay" aria-hidden="true"></div>
       <div class="container">
         <div class="hero-content">
@@ -92,7 +92,7 @@ bootstrapPage(async (site) => {
             </div>
           </div>
           <div class="split-media">
-            <img src="${resolvePath('images/silgokhani-than-kukundi-nalbari-temples-ES3Y6f9CiQ.avif')}" alt="${escapeHtml(t(site.siteName))}">
+            <img src="${resolvePath('assets/images/silgokhani-than-kukundi-nalbari-temples-ES3Y6f9CiQ.avif')}" alt="${escapeHtml(t(site.siteName))}">
             <div class="media-caption">${escapeHtml(t(site.location.shortAddress))}</div>
           </div>
         </div>

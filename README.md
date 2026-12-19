@@ -31,7 +31,7 @@ All visible text lives inside `data/` using `{ "as": "...", "en": "..." }` objec
 2. **History & timeline:** `data/history.json`
 3. **Committee members:** `data/committee.json`
    - Pre-structured with traditional Assamese organizational hierarchy (উপদেষ্টা মণ্ডলী, সভাপতি, কাৰ্যকৰী সভাপতি, উপ-সভাপতি, সাধাৰণ সম্পাদক, যুটীয়া সম্পাদক, কোষাধ্যক্ষ, সহ-কোষাধ্যক্ষ, সাংগঠনিক সম্পাদক, প্ৰচাৰ সম্পাদক, সাংস্কৃতিক সম্পাদক, কাৰ্যকৰী সদস্য, মাঘ মেলা উপ-সমিতি).
-4. **Gallery photos:** Add new photos to `images/` and append an entry in `data/gallery.json`.
+4. **Gallery photos:** Add new photos to `assets/images/` and append an entry in `data/gallery.json`.
 5. **2027 Magh Mela schedule:** `data/events/2027.json`
 
 ### Adding a New Year's Magh Mela Page (e.g., 2028)

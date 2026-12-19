@@ -7,7 +7,7 @@ bootstrapPage(async (site) => {
 
   main.innerHTML = `
     <section class="page-hero">
-      <img class="page-hero-bg" src="${resolvePath('images/silgokhani-than-kukundi-nalbari-temples-7dM16aemwL.jpg')}" alt="">
+      <img class="page-hero-bg" src="${resolvePath('assets/images/silgokhani-than-kukundi-nalbari-temples-7dM16aemwL.jpg')}" alt="">
       <div class="container">
         <span class="eyebrow" style="color:var(--gold-200);">${escapeHtml(t(site.siteName))}</span>
         <h1>${escapeHtml(t(data.pageTitle))}</h1>

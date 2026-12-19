@@ -16,7 +16,7 @@
   "items": [
     {
       "id": "than-golden-hour",
-      "src": "images/silgokhani-than-kukundi-nalbari-temples-eIhhQ2sGfH.jpg",
+      "src": "assets/images/silgokhani-than-kukundi-nalbari-temples-eIhhQ2sGfH.jpg",
       "category": "temple",
       "objectPosition": "center center",
       "title": {
@@ -31,7 +31,7 @@
     },
     {
       "id": "than-mandap-courtyard",
-      "src": "images/silgokhani-than-kukundi-nalbari-temples-7dM16aemwL.jpg",
+      "src": "assets/images/silgokhani-than-kukundi-nalbari-temples-7dM16aemwL.jpg",
       "category": "temple",
       "objectPosition": "left center",
       "title": {
@@ -46,7 +46,7 @@
     },
     {
       "id": "than-three-spires",
-      "src": "images/silgokhani-than-kukundi-nalbari-temples-ES3Y6f9CiQ.avif",
+      "src": "assets/images/silgokhani-than-kukundi-nalbari-temples-ES3Y6f9CiQ.avif",
       "category": "temple",
       "objectPosition": "center center",
       "title": {
@@ -61,7 +61,7 @@
     },
     {
       "id": "than-reflection",
-      "src": "images/silgokhani-than-kukundi-nalbari-temples-TGIozzeMMa.avif",
+      "src": "assets/images/silgokhani-than-kukundi-nalbari-temples-TGIozzeMMa.avif",
       "category": "temple",
       "objectPosition": "center center",
       "title": {
@@ -80,14 +80,14 @@
       "category": "mela",
       "objectPosition": "center center",
       "title": {
-        "as": "মাঘ মেলা / সভা মহোৎসৱ (প্ৰতীকী চিত্ৰ)",
-        "en": "Magh Mela / Sabha Mahotsav (Illustration)"
+        "as": "মাঘ মেলা / সভা মহোৎসৱ (প্ৰতীকী দৃশ্য)",
+        "en": "Magh Mela / Sabha Mahotsav (Representative Scene)"
       },
       "caption": {
         "as": "১ মাঘৰ পৰা ৫ মাঘলৈ অনুষ্ঠিত বাৰ্ষিক সভা মহোৎসৱৰ প্ৰতীকী দৃশ্য। প্ৰকৃত মেলাৰ ফটো পাছত যোগ কৰা হ’ব।",
         "en": "Symbolic depiction of the annual 1–5 Magh celebration. Real festival photos can be added via data/gallery.json."
       },
-      "credit": { "as": "প্ৰতীকী চিত্ৰণ", "en": "Illustrative artwork" }
+      "credit": { "as": "বাস্তৱসন্মত প্ৰতীকী চিত্ৰ (প্ৰকৃত মন্দিৰৰ আধাৰত)", "en": "Photorealistic composite based on actual temple" }
     },
     {
       "id": "lakshmi-motif-illustration",
@@ -95,14 +95,14 @@
       "category": "heritage",
       "objectPosition": "center center",
       "title": {
-        "as": "মা লক্ষ্মীৰ আৰাধনা (প্ৰতীকী চিত্ৰ)",
-        "en": "Maa Lakshmi Devotion (Illustration)"
+        "as": "মা লক্ষ্মীৰ আৰাধনা (প্ৰতীকী দৃশ্য)",
+        "en": "Maa Lakshmi Devotion (Representative Scene)"
       },
       "caption": {
         "as": "থানৰ পৱিত্ৰ শিলৰ মূৰ্তি আৰু মা লক্ষ্মী পূজাৰ কলহ, পদুম আৰু চাকিৰ ভক্তিমূলক প্ৰতীক।",
         "en": "Devotional symbol honoring the sacred stone idol legend of Sri Sri Maa Lakshmi at Silgokhani Than."
       },
-      "credit": { "as": "প্ৰতীকী চিত্ৰণ", "en": "Illustrative artwork" }
+      "credit": { "as": "বাস্তৱসন্মত প্ৰতীকী চিত্ৰ (প্ৰকৃত মন্দিৰৰ আধাৰত)", "en": "Photorealistic composite based on actual temple" }
     },
     {
       "id": "bathou-harmony-illustration",
@@ -110,14 +110,14 @@
       "category": "heritage",
       "objectPosition": "center center",
       "title": {
-        "as": "বাথৌ মন্দিৰ ও সমন্বয় (প্ৰতীকী চিত্ৰ)",
-        "en": "Bathou Altar & Harmony (Illustration)"
+        "as": "বাথৌ মন্দিৰ ও সমন্বয় (প্ৰতীকী দৃশ্য)",
+        "en": "Bathou Altar & Harmony (Representative Scene)"
       },
       "caption": {
         "as": "বড়ো সমাজৰ পৱিত্ৰ সিজু-বাথৌ উপাসনাৰ প্ৰতীকী চিত্ৰ — অসমীয়া ও বড়ো সম্প্ৰীতিৰ অনুপম নিদৰ্শন।",
         "en": "Illustrative tribute to the Bodo Bathou altar located alongside Maa Lakshmi's temple on the sacred grounds."
       },
-      "credit": { "as": "প্ৰতীকী চিত্ৰণ", "en": "Illustrative artwork" }
+      "credit": { "as": "বাস্তৱসন্মত প্ৰতীকী চিত্ৰ (প্ৰকৃত মন্দিৰৰ আধাৰত)", "en": "Photorealistic composite based on actual temple" }
     }
   ]
 }
