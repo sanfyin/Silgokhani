@@ -15,6 +15,21 @@
   ],
   "items": [
     {
+      "id": "than-new-view",
+      "src": "assets/images/temple-new-image.jpeg",
+      "category": "temple",
+      "objectPosition": "center center",
+      "title": {
+        "as": "শিলগোসাঁনী থানৰ নতুন ৰূপ",
+        "en": "Silgokhani Than Temple View"
+      },
+      "caption": {
+        "as": "বনভাগ শোলমাৰীৰ শিলগোসাঁনী থানৰ পবিত্ৰ মন্দিৰ আৰু প্ৰাংগণ।",
+        "en": "Sacred temple and grounds of Silgokhani Than at Bonbhag Solmari."
+      },
+      "credit": { "as": "প্ৰকৃত আলোকচিত্ৰ (স্থানীয় সংগ্ৰহ)", "en": "Real photograph (local collection)" }
+    },
+    {
       "id": "than-golden-hour",
       "src": "assets/images/silgokhani-than-kukundi-nalbari-temples-eIhhQ2sGfH.jpg",
       "category": "temple",
