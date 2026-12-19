@@ -6,16 +6,16 @@
     "en": "Silgokhani Than"
   },
   "altNamesNote": {
-    "as": "কুকুন্দি (খুখুন্দি), নলবাৰী • প্ৰচলিত নাম: শিলগোখানি / শিলগোসাঁনী থান",
-    "en": "Kukundi (Khukhundi), Nalbari • Also known as Shilgosani Than / Silgoshani Than"
+    "as": "বনভাগ, শোলমাৰী, খুখুন্দি, নলবাৰী • প্ৰচলিত নাম: শিলগোখানি / শিলগোসাঁনী থান",
+    "en": "Bonbhag, Solmari, Khukhundi, Nalbari • Also known as Shilgosani Than / Silgoshani Than"
   },
   "tagline": {
     "as": "মা লক্ষ্মীৰ আশীৰ্বাদ আৰু বাথৌ সমন্বয়ৰ পৱিত্ৰ তীৰ্থস্থান",
     "en": "Sacred Shrine of Maa Lakshmi & Symbol of Cultural Harmony"
   },
   "metaDescription": {
-    "as": "নলবাৰী জিলাৰ কুকুন্দিত অৱস্থিত শিলগোসাঁনী থানৰ ইতিহাস, সমিতি, আলোকচিত্ৰ, মাঘ মেলা আৰু সভা মহোৎসৱৰ তথ্য।",
-    "en": "Official information portal for Silgokhani Than (Shilgosani Than), Kukundi, Nalbari, Assam — history, committee, gallery, and annual Magh Mela (Sabha Mahotsav)."
+    "as": "নলবাৰী জিলাৰ বনভাগ, শোলমাৰী, খুখুন্দিত অৱস্থিত শিলগোসাঁনী থানৰ ইতিহাস, সমিতি, আলোকচিত্ৰ, মাঘ মেলা আৰু সভা মহোৎসৱৰ তথ্য।",
+    "en": "Official information portal for Silgokhani Than (Shilgosani Than), Bonbhag, Solmari, Khukhundi, Nalbari, Assam — history, committee, gallery, and annual Magh Mela (Sabha Mahotsav)."
   },
   "nav": {
     "home": { "as": "মুখ্য পৃষ্ঠা", "en": "Home" },
@@ -55,14 +55,14 @@
   },
   "location": {
     "address": {
-      "as": "ডাঙুৱাপাৰা, কুকুন্দি (খুখুন্দি), পূব নলবাৰী, নলবাৰী জিলা, অসম – ৭৮১৩৪০",
-      "en": "Danguapara, Kukundi (Khukhundi), Pub Nalbari, Nalbari District, Assam – 781340"
+      "as": "বনভাগ, শোলমাৰী, খুখুন্দি, নলবাৰী জিলা, অসম – ৭৮১৩৪০",
+      "en": "Bonbhag, Solmari, Khukhundi, Nalbari District, Assam – 781340"
     },
     "shortAddress": {
-      "as": "কুকুন্দি, নলবাৰী, অসম – ৭৮১৩৪০",
-      "en": "Kukundi, Nalbari, Assam – 781340"
+      "as": "বনভাগ, শোলমাৰী, খুখুন্দি, নলবাৰী – ৭৮১৩৪০",
+      "en": "Bonbhag, Solmari, Khukhundi, Nalbari – 781340"
     },
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Silgokhani+Than+Kukundi+Nalbari+Assam+781340",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Silgokhani+Than+Bonbhag+Solmari+Khukhundi+Nalbari+Assam+781340",
     "justdialUrl": "https://www.justdial.com/Nalbari/Silgokhani-Than-Kukundi/9999P3624-3624-240406152019-Y2N8_BZDET",
     "rating": {
       "score": { "as": "৪.৫ / ৫", "en": "4.5 / 5" },
@@ -72,8 +72,8 @@
       {
         "mode": { "as": "পথেৰে (ৰাস্তা)", "en": "By Road" },
         "detail": {
-          "as": "নলবাৰী চহৰৰ পৰা পূব নলবাৰী / কুকুন্দি সংযোগী পথেৰে স্থানীয় অটো, ই-ৰিক্সা বা ব্যক্তিগত বাহনেৰে সহজেই থানলৈ আহিব পাৰি।",
-          "en": "Easily accessible from Nalbari town via the Pub Nalbari / Kukundi road by auto-rickshaw, e-rickshaw, or private vehicle."
+          "as": "নলবাৰী চহৰৰ পৰা বনভাগ / শোলমাৰী-খুখুন্দি সংযোগী পথেৰে স্থানীয় অটো, ই-ৰিক্সা বা ব্যক্তিগত বাহনেৰে সহজেই থানলৈ আহিব পাৰি।",
+          "en": "Easily accessible from Nalbari town via the Bonbhag / Solmari–Khukhundi road by auto-rickshaw, e-rickshaw, or private vehicle."
         }
       },
       {
@@ -146,8 +146,8 @@
       "en": "Sri Sri Silgokhani Than"
     },
     "heroSubtitle": {
-      "as": "মা লক্ষ্মীৰ আশীৰ্বাদ, বাথৌ সমন্বয় আৰু ভক্তপ্ৰাণ ৰাইজৰ অটুট শ্ৰদ্ধাৰ পৱিত্ৰ স্থল — ডাঙুৱাপাৰা, কুকুন্দি, নলবাৰী।",
-      "en": "A sacred sanctuary of Maa Lakshmi, Bodo Bathou harmony, and centuries of living community devotion in Danguapara, Kukundi, Nalbari."
+      "as": "মা লক্ষ্মীৰ আশীৰ্বাদ, বাথৌ সমন্বয় আৰু ভক্তপ্ৰাণ ৰাইজৰ অটুট শ্ৰদ্ধাৰ পৱিত্ৰ স্থল — বনভাগ, শোলমাৰী, খুখুন্দি, নলবাৰী।",
+      "en": "A sacred sanctuary of Maa Lakshmi, Bodo Bathou harmony, and centuries of living community devotion in Bonbhag, Solmari, Khukhundi, Nalbari."
     },
     "whatsNextEyebrow": {
       "as": "পৰৱৰ্তী মুখ্য অনুষ্ঠান • মাঘ মেলা",
@@ -192,7 +192,7 @@
       "en": "Sacred Heritage & Legend"
     },
     "historyPreviewBody": {
-      "as": "‘শিল’ অৰ্থাৎ পাথৰ আৰু ‘গোসাঁনী’ অৰ্থাৎ দেৱী — এই দুই শব্দৰ সংমিশ্ৰণতেই শিলগোসাঁনী নামৰ উৎপত্তি। মাঘ বিহুৰ সময়ত হাজাৰ হাজাৰ ভক্তৰ সমাগমেৰে মুখৰিত হৈ উঠে কুকুন্দিৰ এই পৱিত্ৰ প্ৰাংগণ।",
+      "as": "‘শিল’ অৰ্থাৎ পাথৰ আৰু ‘গোসাঁনী’ অৰ্থাৎ দেৱী — এই দুই শব্দৰ সংমিশ্ৰণতেই শিলগোসাঁনী নামৰ উৎপত্তি। মাঘ বিহুৰ সময়ত হাজাৰ হাজাৰ ভক্তৰ সমাগমেৰে মুখৰিত হৈ উঠে খুখুন্দিৰ এই পৱিত্ৰ প্ৰাংগণ।",
       "en": "Derived from 'Shil' (stone) and 'Gosani' (goddess), Silgokhani Than carries a deeply loved legend of devotion and stands as a living bridge between Assamese and Bodo cultural traditions."
     },
     "galleryPreviewHeading": {
@@ -202,8 +202,8 @@
   },
   "footer": {
     "aboutText": {
-      "as": "ডাঙুৱাপাৰা, কুকুন্দি (নলবাৰী)স্থিত শিলগোসাঁনী থানৰ ইতিহাস, বাৰ্ষিক মাঘ মেলা আৰু সমাজিক কাৰ্যসূচীৰ তথ্য প্ৰচাৰৰ উদ্দেশ্যে নিৰ্মিত এই ৱেবছাইট।",
-      "en": "A community information portal dedicated to the heritage, annual Magh Mela (Sabha Mahotsav), and cultural unity of Silgokhani Than, Kukundi, Nalbari."
+      "as": "বনভাগ, শোলমাৰী, খুখুন্দি (নলবাৰী)স্থিত শিলগোসাঁনী থানৰ ইতিহাস, বাৰ্ষিক মাঘ মেলা আৰু সমাজিক কাৰ্যসূচীৰ তথ্য প্ৰচাৰৰ উদ্দেশ্যে নিৰ্মিত এই ৱেবছাইট।",
+      "en": "A community information portal dedicated to the heritage, annual Magh Mela (Sabha Mahotsav), and cultural unity of Silgokhani Than, Bonbhag, Solmari, Khukhundi, Nalbari."
     },
     "quickLinksTitle": { "as": "প্ৰয়োজনীয় লিংক", "en": "Quick Links" },
     "visitTitle": { "as": "ঠিকনা ও মূল্যাংকন", "en": "Location & Rating" },

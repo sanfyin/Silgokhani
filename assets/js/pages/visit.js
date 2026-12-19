@@ -8,8 +8,8 @@ bootstrapPage(async (site) => {
   const justdialBtn = getLang() === 'as' ? 'Justdial ত চাওক' : 'View on Justdial';
   const pageSubtitle =
     getLang() === 'as'
-      ? 'ডাঙুৱাপাৰা, কুকুন্দি (নলবাৰী)স্থিত শিলগোসাঁনী থানলৈ অহাৰ দিশনিৰ্দেশনা, সময়সূচী আৰু যোগাযোগৰ তথ্য।'
-      : 'Plan your visit to Silgokhani Than in Danguapara, Kukundi, Nalbari — directions, daily darshan timings, and committee contact.';
+      ? 'বনভাগ, শোলমাৰী, খুখুন্দি (নলবাৰী)স্থিত শিলগোসাঁনী থানলৈ অহাৰ দিশনিৰ্দেশনা, সময়সূচী আৰু যোগাযোগৰ তথ্য।'
+      : 'Plan your visit to Silgokhani Than in Bonbhag, Solmari, Khukhundi, Nalbari — directions, daily darshan timings, and committee contact.';
 
   main.innerHTML = `
     <section class="page-hero">
