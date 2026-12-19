@@ -19,13 +19,13 @@
         {
           "role": { "as": "মুখ্য উপদেষ্টা", "en": "Chief Advisor" },
           "name": { "as": "[মুখ্য উপদেষ্টাৰ নাম]", "en": "[Chief Advisor Name]" },
-          "village": { "as": "বনভাগ / শোলমাৰী", "en": "Bonbhag / Solmari" },
+          "village": { "as": "বনভাগ শোলমাৰী", "en": "Bonbhag Solmari" },
           "phone": ""
         },
         {
           "role": { "as": "উপদেষ্টা", "en": "Advisor" },
           "name": { "as": "[উপদেষ্টাৰ নাম ১]", "en": "[Advisor Name 1]" },
-          "village": { "as": "খুখুন্দি, নলবাৰী", "en": "Khukhundi, Nalbari" },
+          "village": { "as": "বনভাগ শোলমাৰী, নলবাৰী", "en": "Bonbhag Solmari, Nalbari" },
           "phone": ""
         },
         {
@@ -47,19 +47,19 @@
         {
           "role": { "as": "সভাপতি", "en": "President" },
           "name": { "as": "[সভাপতিৰ নাম]", "en": "[President Name]" },
-          "village": { "as": "শোলমাৰী, খুখুন্দি", "en": "Solmari, Khukhundi" },
+          "village": { "as": "বনভাগ শোলমাৰী", "en": "Bonbhag Solmari" },
           "phone": "+91 XXXXX XXXXX"
         },
         {
           "role": { "as": "কাৰ্যকৰী সভাপতি", "en": "Working President" },
           "name": { "as": "[কাৰ্যকৰী সভাপতিৰ নাম]", "en": "[Working President Name]" },
-          "village": { "as": "খুখুন্দি, নলবাৰী", "en": "Khukhundi, Nalbari" },
+          "village": { "as": "বনভাগ শোলমাৰী, নলবাৰী", "en": "Bonbhag Solmari, Nalbari" },
           "phone": ""
         },
         {
           "role": { "as": "উপ-সভাপতি", "en": "Vice President" },
           "name": { "as": "[উপ-সভাপতিৰ নাম ১]", "en": "[Vice President Name 1]" },
-          "village": { "as": "খুখুন্দি, নলবাৰী", "en": "Khukhundi, Nalbari" },
+          "village": { "as": "বনভাগ শোলমাৰী, নলবাৰী", "en": "Bonbhag Solmari, Nalbari" },
           "phone": ""
         },
         {
@@ -71,31 +71,31 @@
         {
           "role": { "as": "সাধাৰণ সম্পাদক", "en": "General Secretary" },
           "name": { "as": "[সাধাৰণ সম্পাদকৰ নাম]", "en": "[General Secretary Name]" },
-          "village": { "as": "শোলমাৰী, খুখুন্দি", "en": "Solmari, Khukhundi" },
+          "village": { "as": "বনভাগ শোলমাৰী", "en": "Bonbhag Solmari" },
           "phone": "+91 XXXXX XXXXX"
         },
         {
           "role": { "as": "যুটীয়া / সহকাৰী সম্পাদক", "en": "Joint / Assistant Secretary" },
           "name": { "as": "[যুটীয়া সম্পাদকৰ নাম ১]", "en": "[Joint Secretary Name 1]" },
-          "village": { "as": "খুখুন্দি, নলবাৰী", "en": "Khukhundi, Nalbari" },
+          "village": { "as": "বনভাগ শোলমাৰী, নলবাৰী", "en": "Bonbhag Solmari, Nalbari" },
           "phone": ""
         },
         {
           "role": { "as": "যুটীয়া / সহকাৰী সম্পাদক", "en": "Joint / Assistant Secretary" },
           "name": { "as": "[যুটীয়া সম্পাদকৰ নাম ২]", "en": "[Joint Secretary Name 2]" },
-          "village": { "as": "খুখুন্দি, নলবাৰী", "en": "Khukhundi, Nalbari" },
+          "village": { "as": "বনভাগ শোলমাৰী, নলবাৰী", "en": "Bonbhag Solmari, Nalbari" },
           "phone": ""
         },
         {
           "role": { "as": "কোষাধ্যক্ষ", "en": "Treasurer" },
           "name": { "as": "[কোষাধ্যক্ষৰ নাম]", "en": "[Treasurer Name]" },
-          "village": { "as": "খুখুন্দি, নলবাৰী", "en": "Khukhundi, Nalbari" },
+          "village": { "as": "বনভাগ শোলমাৰী, নলবাৰী", "en": "Bonbhag Solmari, Nalbari" },
           "phone": ""
         },
         {
           "role": { "as": "সহ-কোষাধ্যক্ষ", "en": "Assistant Treasurer" },
           "name": { "as": "[সহ-কোষাধ্যক্ষৰ নাম]", "en": "[Assistant Treasurer Name]" },
-          "village": { "as": "খুখুন্দি, নলবাৰী", "en": "Khukhundi, Nalbari" },
+          "village": { "as": "বনভাগ শোলমাৰী, নলবাৰী", "en": "Bonbhag Solmari, Nalbari" },
           "phone": ""
         },
         {
@@ -107,13 +107,13 @@
         {
           "role": { "as": "প্ৰচাৰ সম্পাদক", "en": "Publicity Secretary" },
           "name": { "as": "[প্ৰচাৰ সম্পাদকৰ নাম]", "en": "[Publicity Secretary Name]" },
-          "village": { "as": "খুখুন্দি, নলবাৰী", "en": "Khukhundi, Nalbari" },
+          "village": { "as": "বনভাগ শোলমাৰী, নলবাৰী", "en": "Bonbhag Solmari, Nalbari" },
           "phone": ""
         },
         {
           "role": { "as": "সাংস্কৃতিক সম্পাদক", "en": "Cultural Secretary" },
           "name": { "as": "[সাংস্কৃতিক সম্পাদকৰ নাম]", "en": "[Cultural Secretary Name]" },
-          "village": { "as": "খুখুন্দি, নলবাৰী", "en": "Khukhundi, Nalbari" },
+          "village": { "as": "বনভাগ শোলমাৰী, নলবাৰী", "en": "Bonbhag Solmari, Nalbari" },
           "phone": ""
         }
       ]
@@ -129,19 +129,19 @@
         {
           "role": { "as": "কাৰ্যকৰী সদস্য", "en": "Executive Member" },
           "name": { "as": "[সদস্যৰ নাম ১]", "en": "[Member Name 1]" },
-          "village": { "as": "শোলমাৰী", "en": "Solmari" },
+          "village": { "as": "বনভাগ শোলমাৰী", "en": "Bonbhag Solmari" },
           "phone": ""
         },
         {
           "role": { "as": "কাৰ্যকৰী সদস্য", "en": "Executive Member" },
           "name": { "as": "[সদস্যৰ নাম ২]", "en": "[Member Name 2]" },
-          "village": { "as": "খুখুন্দি", "en": "Khukhundi" },
+          "village": { "as": "বনভাগ শোলমাৰী", "en": "Bonbhag Solmari" },
           "phone": ""
         },
         {
           "role": { "as": "কাৰ্যকৰী সদস্য", "en": "Executive Member" },
           "name": { "as": "[সদস্যৰ নাম ৩]", "en": "[Member Name 3]" },
-          "village": { "as": "খুখুন্দি", "en": "Khukhundi" },
+          "village": { "as": "বনভাগ শোলমাৰী", "en": "Bonbhag Solmari" },
           "phone": ""
         },
         {
@@ -163,25 +163,25 @@
         {
           "role": { "as": "পূজা-পাৰ্বণ ও ধৰ্মীয় উপ-সমিতিৰ আহ্বায়ক", "en": "Convener, Puja & Rituals" },
           "name": { "as": "[আহ্বায়কৰ নাম]", "en": "[Convener Name]" },
-          "village": { "as": "খুখুন্দি", "en": "Khukhundi" },
+          "village": { "as": "বনভাগ শোলমাৰী", "en": "Bonbhag Solmari" },
           "phone": ""
         },
         {
           "role": { "as": "প্ৰসাদ ও আপ্যায়ন উপ-সমিতিৰ আহ্বায়ক", "en": "Convener, Prasad & Hospitality" },
           "name": { "as": "[আহ্বায়কৰ নাম]", "en": "[Convener Name]" },
-          "village": { "as": "খুখুন্দি", "en": "Khukhundi" },
+          "village": { "as": "বনভাগ শোলমাৰী", "en": "Bonbhag Solmari" },
           "phone": ""
         },
         {
           "role": { "as": "মঞ্চ ও সাংস্কৃতিক উপ-সমিতিৰ আহ্বায়ক", "en": "Convener, Stage & Cultural" },
           "name": { "as": "[আহ্বায়কৰ নাম]", "en": "[Convener Name]" },
-          "village": { "as": "খুখুন্দি", "en": "Khukhundi" },
+          "village": { "as": "বনভাগ শোলমাৰী", "en": "Bonbhag Solmari" },
           "phone": ""
         },
         {
           "role": { "as": "স্বেচ্ছাসেৱক ও শৃংখলা উপ-সমিতিৰ আহ্বায়ক", "en": "Convener, Volunteers & Security" },
           "name": { "as": "[আহ্বায়কৰ নাম]", "en": "[Convener Name]" },
-          "village": { "as": "খুখুন্দি", "en": "Khukhundi" },
+          "village": { "as": "বনভাগ শোলমাৰী", "en": "Bonbhag Solmari" },
           "phone": ""
         }
       ]

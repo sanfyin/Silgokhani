@@ -1,6 +1,6 @@
 # শিলগোসাঁনী থান (Silgokhani Than) — Static Website
 
-Bilingual static website for **Silgokhani Than (Shilgosani Than / শিলগোসাঁনী থান)**, Bonbhag, Solmari, Khukhundi, Nalbari District, Assam – 781340.
+Bilingual static website for **Silgokhani Than (Shilgosani Than / শিলগোসাঁনী থান)**, Bonbhag Solmari, Khukhundi, Nalbari District, Assam – 781340.
 
 - **Primary language:** Assamese (`as`) with instant persistent switch to English (`en`)
 - **Zero-build stack:** Pure HTML5, CSS3, ES Modules, and editable JSON files under `data/`

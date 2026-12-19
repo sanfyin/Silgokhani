@@ -25,8 +25,8 @@
     "en": "15 – 19 January 2027"
   },
   "venue": {
-    "as": "শিলগোসাঁনী থান প্ৰাংগণ, বনভাগ, শোলমাৰী, খুখুন্দি, নলবাৰী, অসম – ৭৮১৩৪০",
-    "en": "Silgokhani Than Premises, Bonbhag, Solmari, Khukhundi, Nalbari, Assam – 781340"
+    "as": "শিলগোসাঁনী থান প্ৰাংগণ, বনভাগ শোলমাৰী, খুখুন্দি, নলবাৰী, অসম – ৭৮১৩৪০",
+    "en": "Silgokhani Than Premises, Bonbhag Solmari, Khukhundi, Nalbari, Assam – 781340"
   },
   "overview": {
     "as": "মাঘ বিহুৰ পৱিত্ৰ উৰুকাৰ পাছদিনা অৰ্থাৎ ১ মাঘ (১৫ জানুৱাৰী ২০২৭) তাৰিখৰ পৰা ৫ মাঘ (১৯ জানুৱাৰী ২০২৭) লৈ পাঁচদিনীয়া বৰ্ণাঢ্য কাৰ্যসূচীৰে শিলগোসাঁনী থান সভা মহোৎসৱ (মাঘ মেলা) অনুষ্ঠিত হ’ব। তলত দিয়া কাৰ্যসূচীসমূহ পৰম্পৰাগত খচৰা হিচাপে প্ৰস্তুত কৰা হৈছে — চূড়ান্ত সময়সূচী data/events/2027.json ফাইলত সহজেই আপডেট কৰিব পাৰিব।",
@@ -45,17 +45,17 @@
       }
     },
     {
-      "title": { "as": "মা লক্ষ্মী পূজা ও বাথৌ আৰাধনা", "en": "Maa Lakshmi & Bathou Prayers" },
+      "title": { "as": "মা লক্ষ্মী পূজা ও মহাপ্ৰসাদ", "en": "Maa Lakshmi Puja & Mahaprasad" },
       "text": {
-        "as": "থানৰ উভয় উপাসনাস্থলীত ভক্তিভাৱে পূজা-অৰ্চনা, নৈবেদ্য ও মহাপ্ৰসাদ বিতৰণ।",
-        "en": "Devotional prayers, offerings, and community Mahaprasad across both temple traditions."
+        "as": "থানৰ মূল মন্দিৰত ভক্তিভাৱে পূজা-অৰ্চনা, নৈবেদ্য ও মহাপ্ৰসাদ বিতৰণ।",
+        "en": "Devotional prayers, offerings, and community Mahaprasad at the main temple."
       }
     },
     {
       "title": { "as": "লোক-সাংস্কৃতিক অনুষ্ঠান", "en": "Folk Cultural Evenings" },
       "text": {
-        "as": "অসমীয়া নাম-প্ৰসঙ্গ, দিহানাম, বড়ো বাগৰুম্বা নৃত্য আৰু স্থানীয় শিল্পীসকলৰ সাংস্কৃতিক অনুষ্ঠান।",
-        "en": "Evenings featuring Naam-Prasanga, Diha Naam, Bodo folk dances, and local cultural troupes."
+        "as": "অসমীয়া নাম-প্ৰসঙ্গ, দিহানাম আৰু স্থানীয় শিল্পীসকলৰ সাংস্কৃতিক অনুষ্ঠান।",
+        "en": "Evenings featuring Naam-Prasanga, Diha Naam, and local cultural troupes."
       }
     },
     {
@@ -75,7 +75,7 @@
       "sessions": [
         { "time": { "as": "পুৱা ৫:৩০", "en": "5:30 AM" }, "item": { "as": "ঊষা কীৰ্তন ও প্ৰাতঃ স্বচ্ছতা অভিযান", "en": "Usha Kirtan & Morning Cleanliness Drive" } },
         { "time": { "as": "পুৱা ৮:৩০", "en": "8:30 AM" }, "item": { "as": "ধৰ্মধ্বজা উত্তোলন ও স্মৃতি তৰ্পণ", "en": "Dharma Dhwaja Hoisting & Smriti Tarpan" } },
-        { "time": { "as": "পুৱা ১০:৩০", "en": "10:30 AM" }, "item": { "as": "শ্ৰী শ্ৰী মা লক্ষ্মী পূজা, বাথৌ প্ৰাৰ্থনা ও মণ্ডপ উদ্বোধন", "en": "Maa Lakshmi Puja, Bathou Prayers & Pandal Inauguration" } },
+        { "time": { "as": "পুৱা ১০:৩০", "en": "10:30 AM" }, "item": { "as": "শ্ৰী শ্ৰী মা লক্ষ্মী পূজা ও মণ্ডপ উদ্বোধন", "en": "Maa Lakshmi Puja & Pandal Inauguration" } },
         { "time": { "as": "দুপৰীয়া ১:০০", "en": "1:00 PM" }, "item": { "as": "ভাগৱত পাঠ আৰম্ভ ও প্ৰসাদ বিতৰণ", "en": "Bhagawat Path Opening & Prasad Distribution" } },
         { "time": { "as": "সন্ধিয়া ৬:০০", "en": "6:00 PM" }, "item": { "as": "নাম-প্ৰসঙ্গ ও বন্তি প্ৰজ্বলন", "en": "Evening Naam-Prasanga & Lamp Lighting" } }
       ]
@@ -101,7 +101,7 @@
         { "time": { "as": "পুৱা ৬:০০", "en": "6:00 AM" }, "item": { "as": "দৈনন্দিন পূজা ও আয়তীৰ নাম", "en": "Daily Puja & Traditional Ayoti Naam" } },
         { "time": { "as": "পুৱা ১১:০০", "en": "11:00 AM" }, "item": { "as": "ছাত্ৰ-ছাত্ৰীৰ মাজত সাহিত্য ও চিত্ৰাংকন প্ৰতিযোগিতা", "en": "Student Literary & Art Competitions" } },
         { "time": { "as": "দুপৰীয়া ২:০০", "en": "2:00 PM" }, "item": { "as": "সমূহীয়া প্ৰসাদ বিতৰণ", "en": "Community Mahaprasad Distribution" } },
-        { "time": { "as": "সন্ধিয়া ৬:০০", "en": "6:00 PM" }, "item": { "as": "অসমীয়া ও বড়ো লোকনৃত্য (বাগৰুম্বা, বিহু আদি)", "en": "Assamese & Bodo Folk Cultural Evening" } }
+        { "time": { "as": "সন্ধিয়া ৬:০০", "en": "6:00 PM" }, "item": { "as": "অসমীয়া লোকনৃত্য ও সাংস্কৃতিক সন্ধ্যা (বিহু আদি)", "en": "Assamese Folk & Cultural Evening" } }
       ]
     },
     {
@@ -145,7 +145,7 @@
       "src": "assets/images/silgokhani-than-kukundi-nalbari-temples-eIhhQ2sGfH.jpg",
       "caption": {
         "as": "শিলগোসাঁনী থানৰ মূল প্ৰাংগণ",
-        "en": "Main venue at Silgokhani Than, Bonbhag, Solmari, Khukhundi"
+        "en": "Main venue at Silgokhani Than, Bonbhag Solmari"
       }
     },
     {
