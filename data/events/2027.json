@@ -1,0 +1,159 @@
+{
+  "year": 2027,
+  "status": "upcoming",
+  "edition": {
+    "as": "[বছৰৰ সংখ্যা]-তম বাৰ্ষিক সভা মহোৎসৱ (সম্পাদনা কৰিব)",
+    "en": "[Edition No.]th Annual Sabha Mahotsav (To be confirmed)"
+  },
+  "title": {
+    "as": "শিলগোসাঁনী থান সভা মহোৎসৱ ২০২৭",
+    "en": "Silgokhani Than Sabha Mahotsav 2027"
+  },
+  "subtitle": {
+    "as": "পৱিত্ৰ মাঘ মাহৰ আৰম্ভণিতে ৫ দিনীয়া বাৰ্ষিক মাঘ মেলা",
+    "en": "Five-Day Annual Magh Mela at the Start of the Holy Month of Magh"
+  },
+  "heroImage": "assets/images/magh-mela.jpg",
+  "startDate": "2027-01-15T06:00:00+05:30",
+  "endDate": "2027-01-19T21:00:00+05:30",
+  "assameseDateRange": {
+    "as": "১ মাঘৰ পৰা ৫ মাঘলৈ (১৯৪৮ শক)",
+    "en": "1st to 5th Magh (1948 Saka)"
+  },
+  "gregorianDateRange": {
+    "as": "১৫ – ১৯ জানুৱাৰী, ২০২৭",
+    "en": "15 – 19 January 2027"
+  },
+  "venue": {
+    "as": "শিলগোসাঁনী থান প্ৰাংগণ, ডাঙুৱাপাৰা, কুকুন্দি, নলবাৰী, অসম – ৭৮১৩৪০",
+    "en": "Silgokhani Than Premises, Danguapara, Kukundi, Nalbari, Assam – 781340"
+  },
+  "overview": {
+    "as": "মাঘ বিহুৰ পৱিত্ৰ উৰুকাৰ পাছদিনা অৰ্থাৎ ১ মাঘ (১৫ জানুৱাৰী ২০২৭) তাৰিখৰ পৰা ৫ মাঘ (১৯ জানুৱাৰী ২০২৭) লৈ পাঁচদিনীয়া বৰ্ণাঢ্য কাৰ্যসূচীৰে শিলগোসাঁনী থান সভা মহোৎসৱ (মাঘ মেলা) অনুষ্ঠিত হ’ব। তলত দিয়া কাৰ্যসূচীসমূহ পৰম্পৰাগত খচৰা হিচাপে প্ৰস্তুত কৰা হৈছে — চূড়ান্ত সময়সূচী data/events/2027.json ফাইলত সহজেই আপডেট কৰিব পাৰিব।",
+    "en": "Immediately following Bhogali Bihu Uruka, the five-day Silgokhani Than Sabha Mahotsav (Magh Mela) will be celebrated from 1st Magh (15 January 2027) to 5th Magh (19 January 2027). The day-by-day schedule below is a tentative traditional draft editable in data/events/2027.json."
+  },
+  "scheduleNotice": {
+    "as": "টোকা: এই সূচী বৰ্তমান সম্ভাৱ্য খচৰা (placeholder)। সমিতিৰ চূড়ান্ত কাৰ্যসূচী প্ৰকাশ হোৱাৰ লগে লগে আপডেট কৰা হ’ব।",
+    "en": "Note: Tentative placeholder schedule. Final confirmed timings will be updated once announced by the 2027 organizing committee."
+  },
+  "highlights": [
+    {
+      "title": { "as": "ঊষা কীৰ্তন ও ধৰ্মধ্বজা উত্তোলন", "en": "Usha Kirtan & Flag Hoisting" },
+      "text": {
+        "as": "১ মাঘৰ পুৱা মাংগলিক ধ্বনিৰে ধৰ্মধ্বজা উত্তোলন আৰু ভাগৱত পাঠৰ শুভাৰম্ভ।",
+        "en": "Dawn devotional hymns, ceremonial Dharma Dhwaja hoisting, and opening of Bhagawat Path on 1st Magh."
+      }
+    },
+    {
+      "title": { "as": "মা লক্ষ্মী পূজা ও বাথৌ আৰাধনা", "en": "Maa Lakshmi & Bathou Prayers" },
+      "text": {
+        "as": "থানৰ উভয় উপাসনাস্থলীত ভক্তিভাৱে পূজা-অৰ্চনা, নৈবেদ্য ও মহাপ্ৰসাদ বিতৰণ।",
+        "en": "Devotional prayers, offerings, and community Mahaprasad across both temple traditions."
+      }
+    },
+    {
+      "title": { "as": "লোক-সাংস্কৃতিক অনুষ্ঠান", "en": "Folk Cultural Evenings" },
+      "text": {
+        "as": "অসমীয়া নাম-প্ৰসঙ্গ, দিহানাম, বড়ো বাগৰুম্বা নৃত্য আৰু স্থানীয় শিল্পীসকলৰ সাংস্কৃতিক অনুষ্ঠান।",
+        "en": "Evenings featuring Naam-Prasanga, Diha Naam, Bodo folk dances, and local cultural troupes."
+      }
+    },
+    {
+      "title": { "as": "পৰম্পৰাগত মেলা ও গ্ৰামীণ বজাৰ", "en": "Traditional Mela & Fair" },
+      "text": {
+        "as": "পাঁচদিন ধৰি থলুৱা খাদ্য, হস্তশিল্প, কিতাপ আৰু পাৰিবাৰিক আনন্দমেলা।",
+        "en": "Five days of traditional Assamese snacks, local crafts, book stalls, and family fair."
+      }
+    }
+  ],
+  "days": [
+    {
+      "dayNumber": 1,
+      "assameseDate": { "as": "১ মাঘ, ১৯৪৮ শক", "en": "1st Magh, 1948 Saka" },
+      "gregorianDate": { "as": "১৫ জানুৱাৰী, ২০২৭ (শুক্ৰবাৰ)", "en": "15 January 2027 (Friday)" },
+      "theme": { "as": "উদ্বোধনী দিন • ধৰ্মধ্বজা উত্তোলন", "en": "Inauguration • Dharma Dhwaja Hoisting" },
+      "sessions": [
+        { "time": { "as": "পুৱা ৫:৩০", "en": "5:30 AM" }, "item": { "as": "ঊষা কীৰ্তন ও প্ৰাতঃ স্বচ্ছতা অভিযান", "en": "Usha Kirtan & Morning Cleanliness Drive" } },
+        { "time": { "as": "পুৱা ৮:৩০", "en": "8:30 AM" }, "item": { "as": "ধৰ্মধ্বজা উত্তোলন ও স্মৃতি তৰ্পণ", "en": "Dharma Dhwaja Hoisting & Smriti Tarpan" } },
+        { "time": { "as": "পুৱা ১০:৩০", "en": "10:30 AM" }, "item": { "as": "শ্ৰী শ্ৰী মা লক্ষ্মী পূজা, বাথৌ প্ৰাৰ্থনা ও মণ্ডপ উদ্বোধন", "en": "Maa Lakshmi Puja, Bathou Prayers & Pandal Inauguration" } },
+        { "time": { "as": "দুপৰীয়া ১:০০", "en": "1:00 PM" }, "item": { "as": "ভাগৱত পাঠ আৰম্ভ ও প্ৰসাদ বিতৰণ", "en": "Bhagawat Path Opening & Prasad Distribution" } },
+        { "time": { "as": "সন্ধিয়া ৬:০০", "en": "6:00 PM" }, "item": { "as": "নাম-প্ৰসঙ্গ ও বন্তি প্ৰজ্বলন", "en": "Evening Naam-Prasanga & Lamp Lighting" } }
+      ]
+    },
+    {
+      "dayNumber": 2,
+      "assameseDate": { "as": "২ মাঘ, ১৯৪৮ শক", "en": "2nd Magh, 1948 Saka" },
+      "gregorianDate": { "as": "১৬ জানুৱাৰী, ২০২৭ (শনিবাৰ)", "en": "16 January 2027 (Saturday)" },
+      "theme": { "as": "আধ্যাত্মিক আলোচনা ও ভক্তি দিন", "en": "Spiritual Discourse & Devotion" },
+      "sessions": [
+        { "time": { "as": "পুৱা ৬:০০", "en": "6:00 AM" }, "item": { "as": "প্ৰাতঃ পূজা, আৰতি ও ভাগৱত পাঠ", "en": "Morning Puja, Aarti & Bhagawat Path" } },
+        { "time": { "as": "পুৱা ১১:০০", "en": "11:00 AM" }, "item": { "as": "মহিলা নাম-প্ৰসঙ্গ ও লক্ষ্মী বন্দনা", "en": "Women's Naam-Prasanga & Lakshmi Bandana" } },
+        { "time": { "as": "আবেলি ৩:০০", "en": "3:00 PM" }, "item": { "as": "ধৰ্মালোচনী সভা (সাময়িক খচৰা)", "en": "Religious Discourse & Seminar (Tentative)" } },
+        { "time": { "as": "সন্ধিয়া ৬:৩০", "en": "6:30 PM" }, "item": { "as": "দিহানাম ও ভক্তিমূলক সংগীত সন্ধ্যা", "en": "Diha Naam & Devotional Music Evening" } }
+      ]
+    },
+    {
+      "dayNumber": 3,
+      "assameseDate": { "as": "৩ মাঘ, ১৯৪৮ শক", "en": "3rd Magh, 1948 Saka" },
+      "gregorianDate": { "as": "১৭ জানুৱাৰী, ২০২৭ (দেওবাৰ)", "en": "17 January 2027 (Sunday)" },
+      "theme": { "as": "সমন্বয় ও সাংস্কৃতিক দিন", "en": "Harmony & Folk Culture Day" },
+      "sessions": [
+        { "time": { "as": "পুৱা ৬:০০", "en": "6:00 AM" }, "item": { "as": "দৈনন্দিন পূজা ও আয়তীৰ নাম", "en": "Daily Puja & Traditional Ayoti Naam" } },
+        { "time": { "as": "পুৱা ১১:০০", "en": "11:00 AM" }, "item": { "as": "ছাত্ৰ-ছাত্ৰীৰ মাজত সাহিত্য ও চিত্ৰাংকন প্ৰতিযোগিতা", "en": "Student Literary & Art Competitions" } },
+        { "time": { "as": "দুপৰীয়া ২:০০", "en": "2:00 PM" }, "item": { "as": "সমূহীয়া প্ৰসাদ বিতৰণ", "en": "Community Mahaprasad Distribution" } },
+        { "time": { "as": "সন্ধিয়া ৬:০০", "en": "6:00 PM" }, "item": { "as": "অসমীয়া ও বড়ো লোকনৃত্য (বাগৰুম্বা, বিহু আদি)", "en": "Assamese & Bodo Folk Cultural Evening" } }
+      ]
+    },
+    {
+      "dayNumber": 4,
+      "assameseDate": { "as": "৪ মাঘ, ১৯৪৮ শক", "en": "4th Magh, 1948 Saka" },
+      "gregorianDate": { "as": "১৮ জানুৱাৰী, ২০২৭ (সোমবাৰ)", "en": "18 January 2027 (Monday)" },
+      "theme": { "as": "সাহিত্য, সমাজ ও মুকলি সভা", "en": "Community & Open Session" },
+      "sessions": [
+        { "time": { "as": "পুৱা ৬:০০", "en": "6:00 AM" }, "item": { "as": "প্ৰাতঃ পূজা ও ভাগৱত পাঠ", "en": "Morning Puja & Bhagawat Path" } },
+        { "time": { "as": "দুপৰীয়া ১২:৩০", "en": "12:30 PM" }, "item": { "as": "মুকলি সভা ও স্মৃতিগ্ৰন্থ উন্মোচন (সাময়িক)", "en": "Open Meeting & Souvenir Release (Tentative)" } },
+        { "time": { "as": "সন্ধিয়া ৬:৩০", "en": "6:30 PM" }, "item": { "as": "সাংস্কৃতিক অনুষ্ঠান / ভাওনা বা নাট প্ৰদৰ্শন", "en": "Cultural Evening / Traditional Drama" } }
+      ]
+    },
+    {
+      "dayNumber": 5,
+      "assameseDate": { "as": "৫ মাঘ, ১৯৪৮ শক", "en": "5th Magh, 1948 Saka" },
+      "gregorianDate": { "as": "১৯ জানুৱাৰী, ২০২৭ (মঙলবাৰ)", "en": "19 January 2027 (Tuesday)" },
+      "theme": { "as": "সামৰণি দিন • মহাপ্ৰসাদ ও ধন্যবাদ জ্ঞাপন", "en": "Closing Day • Concluding Prayers" },
+      "sessions": [
+        { "time": { "as": "পুৱা ৬:০০", "en": "6:00 AM" }, "item": { "as": "প্ৰাতঃ কীৰ্তন ও শেষ দিনৰ পূজা-অৰ্চনা", "en": "Morning Kirtan & Concluding Puja" } },
+        { "time": { "as": "দুপৰীয়া ১২:০০", "en": "12:00 PM" }, "item": { "as": "ভাগৱত পাঠ সমাপ্তি, পূৰ্ণাহুতি ও মহাপ্ৰসাদ", "en": "Bhagawat Conclusion, Purnahuti & Mahaprasad" } },
+        { "time": { "as": "আবেলি ৪:০০", "en": "4:00 PM" }, "item": { "as": "বঁটা বিতৰণ, শলাগৰ শৰাই ও আনুষ্ঠানিক সামৰণি", "en": "Prize Distribution, Vote of Thanks & Closing" } }
+      ]
+    }
+  ],
+  "visitorTips": [
+    { "as": "পুৱাৰ শীতৰ বাবে পৰ্যাপ্ত গৰম কাপোৰ লগত আনক।", "en": "Bring warm clothing for crisp mid-January morning and evening sessions." },
+    { "as": "মন্দিৰ প্ৰাংগণৰ পৱিত্ৰতা ও পৰিচ্ছন্নতা বজাই ৰখাত সহায় কৰক।", "en": "Help keep the sacred temple premises clean and plastic-free." },
+    { "as": "পাৰ্কিঙৰ বাবে স্বেচ্ছাসেৱকসকলৰ নিৰ্দেশনা মানি চলক।", "en": "Follow guidance from local volunteers for parking and queue management." },
+    { "as": "প্ৰবীণ ভক্ত আৰু শিশুসকলৰ বাবে বিশেষ সহায় কেন্দ্ৰৰ ব্যৱস্থা থাকিব।", "en": "Dedicated assistance will be arranged for senior devotees and families." }
+  ],
+  "photos": [
+    {
+      "src": "assets/images/magh-mela.jpg",
+      "caption": {
+        "as": "২০২৭ মাঘ মেলাৰ প্ৰতীকী চিত্ৰণ",
+        "en": "Illustrative banner for the 2027 Magh Mela"
+      }
+    },
+    {
+      "src": "images/silgokhani-than-kukundi-nalbari-temples-eIhhQ2sGfH.jpg",
+      "caption": {
+        "as": "শিলগোসাঁনী থানৰ মূল প্ৰাংগণ",
+        "en": "Main venue at Silgokhani Than, Kukundi"
+      }
+    },
+    {
+      "src": "images/silgokhani-than-kukundi-nalbari-temples-7dM16aemwL.jpg",
+      "caption": {
+        "as": "নাম-প্ৰসঙ্গ আৰু অনুষ্ঠানৰ মূল সভামণ্ডপ",
+        "en": "The Sabha Mandap pavilion for prayers and gatherings"
+      }
+    }
+  ]
+}

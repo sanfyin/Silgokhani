@@ -1,0 +1,190 @@
+{
+  "pageTitle": {
+    "as": "পৰিচালনা সমিতি আৰু উপ-সমিতি",
+    "en": "Committee Members"
+  },
+  "pageSubtitle": {
+    "as": "শিলগোসাঁনী থান পৰিচালনা সমিতি আৰু বাৰ্ষিক মাঘ মেলা উদযাপন সমিতিৰ সাংগঠনিক গঠন। (তলৰ নামসমূহ বৰ্তমান স্থানধাৰক — data/committee.json ফাইলত সহজেই সম্পাদনা কৰিব পাৰিব।)",
+    "en": "Organizational structure of the Silgokhani Than Management Committee and Magh Mela Sub-Committee. (Names below are Assamese hierarchy placeholders editable in data/committee.json.)"
+  },
+  "groups": [
+    {
+      "id": "advisory",
+      "title": { "as": "উপদেষ্টা মণ্ডলী", "en": "Advisory Board (Upadesta Mandali)" },
+      "subtitle": {
+        "as": "থানৰ ঐতিহ্য সংৰক্ষণ আৰু পথ-নিৰ্দেশনা প্ৰদানকাৰী জ্যেষ্ঠ সদস্যবৃন্দ",
+        "en": "Senior community elders guiding heritage preservation and affairs"
+      },
+      "members": [
+        {
+          "role": { "as": "মুখ্য উপদেষ্টা", "en": "Chief Advisor" },
+          "name": { "as": "[মুখ্য উপদেষ্টাৰ নাম]", "en": "[Chief Advisor Name]" },
+          "village": { "as": "ডাঙুৱাপাৰা / কুকুন্দি", "en": "Danguapara / Kukundi" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "উপদেষ্টা", "en": "Advisor" },
+          "name": { "as": "[উপদেষ্টাৰ নাম ১]", "en": "[Advisor Name 1]" },
+          "village": { "as": "কুকুন্দি, নলবাৰী", "en": "Kukundi, Nalbari" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "উপদেষ্টা", "en": "Advisor" },
+          "name": { "as": "[উপদেষ্টাৰ নাম ২]", "en": "[Advisor Name 2]" },
+          "village": { "as": "পূব নলবাৰী", "en": "Pub Nalbari" },
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "executive",
+      "title": { "as": "পৰিচালনা সমিতি (মুখ্য কাৰ্যবাহী)", "en": "Management Committee (Parichalana Samiti)" },
+      "subtitle": {
+        "as": "অসমৰ পৰম্পৰাগত সংগঠনসমূহৰ পদানুক্ৰম অনুসৰি সাজু কৰা স্থানধাৰক তালিকা",
+        "en": "Arranged according to traditional Assamese organizational hierarchy"
+      },
+      "members": [
+        {
+          "role": { "as": "সভাপতি", "en": "President" },
+          "name": { "as": "[সভাপতিৰ নাম]", "en": "[President Name]" },
+          "village": { "as": "ডাঙুৱাপাৰা, কুকুন্দি", "en": "Danguapara, Kukundi" },
+          "phone": "+91 XXXXX XXXXX"
+        },
+        {
+          "role": { "as": "কাৰ্যকৰী সভাপতি", "en": "Working President" },
+          "name": { "as": "[কাৰ্যকৰী সভাপতিৰ নাম]", "en": "[Working President Name]" },
+          "village": { "as": "কুকুন্দি, নলবাৰী", "en": "Kukundi, Nalbari" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "উপ-সভাপতি", "en": "Vice President" },
+          "name": { "as": "[উপ-সভাপতিৰ নাম ১]", "en": "[Vice President Name 1]" },
+          "village": { "as": "কুকুন্দি, নলবাৰী", "en": "Kukundi, Nalbari" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "উপ-সভাপতি", "en": "Vice President" },
+          "name": { "as": "[উপ-সভাপতিৰ নাম ২]", "en": "[Vice President Name 2]" },
+          "village": { "as": "নলবাৰী", "en": "Nalbari" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "সাধাৰণ সম্পাদক", "en": "General Secretary" },
+          "name": { "as": "[সাধাৰণ সম্পাদকৰ নাম]", "en": "[General Secretary Name]" },
+          "village": { "as": "ডাঙুৱাপাৰা, কুকুন্দি", "en": "Danguapara, Kukundi" },
+          "phone": "+91 XXXXX XXXXX"
+        },
+        {
+          "role": { "as": "যুটীয়া / সহকাৰী সম্পাদক", "en": "Joint / Assistant Secretary" },
+          "name": { "as": "[যুটীয়া সম্পাদকৰ নাম ১]", "en": "[Joint Secretary Name 1]" },
+          "village": { "as": "কুকুন্দি, নলবাৰী", "en": "Kukundi, Nalbari" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "যুটীয়া / সহকাৰী সম্পাদক", "en": "Joint / Assistant Secretary" },
+          "name": { "as": "[যুটীয়া সম্পাদকৰ নাম ২]", "en": "[Joint Secretary Name 2]" },
+          "village": { "as": "কুকুন্দি, নলবাৰী", "en": "Kukundi, Nalbari" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "কোষাধ্যক্ষ", "en": "Treasurer" },
+          "name": { "as": "[কোষাধ্যক্ষৰ নাম]", "en": "[Treasurer Name]" },
+          "village": { "as": "কুকুন্দি, নলবাৰী", "en": "Kukundi, Nalbari" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "সহ-কোষাধ্যক্ষ", "en": "Assistant Treasurer" },
+          "name": { "as": "[সহ-কোষাধ্যক্ষৰ নাম]", "en": "[Assistant Treasurer Name]" },
+          "village": { "as": "কুকুন্দি, নলবাৰী", "en": "Kukundi, Nalbari" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "সাংগঠনিক সম্পাদক", "en": "Organizing Secretary" },
+          "name": { "as": "[সাংগঠনিক সম্পাদকৰ নাম]", "en": "[Organizing Secretary Name]" },
+          "village": { "as": "পূব নলবাৰী", "en": "Pub Nalbari" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "প্ৰচাৰ সম্পাদক", "en": "Publicity Secretary" },
+          "name": { "as": "[প্ৰচাৰ সম্পাদকৰ নাম]", "en": "[Publicity Secretary Name]" },
+          "village": { "as": "কুকুন্দি, নলবাৰী", "en": "Kukundi, Nalbari" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "সাংস্কৃতিক সম্পাদক", "en": "Cultural Secretary" },
+          "name": { "as": "[সাংস্কৃতিক সম্পাদকৰ নাম]", "en": "[Cultural Secretary Name]" },
+          "village": { "as": "কুকুন্দি, নলবাৰী", "en": "Kukundi, Nalbari" },
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "executive-members",
+      "title": { "as": "কাৰ্যকৰী সদস্যবৃন্দ", "en": "Executive Members" },
+      "subtitle": {
+        "as": "থানৰ বিভিন্ন কাৰ্যসূচী আৰু স্বেচ্ছাসেৱক দায়িত্বত নিয়োজিত সদস্যসকল",
+        "en": "Members supporting temple operations and community programs"
+      },
+      "members": [
+        {
+          "role": { "as": "কাৰ্যকৰী সদস্য", "en": "Executive Member" },
+          "name": { "as": "[সদস্যৰ নাম ১]", "en": "[Member Name 1]" },
+          "village": { "as": "ডাঙুৱাপাৰা", "en": "Danguapara" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "কাৰ্যকৰী সদস্য", "en": "Executive Member" },
+          "name": { "as": "[সদস্যৰ নাম ২]", "en": "[Member Name 2]" },
+          "village": { "as": "কুকুন্দি", "en": "Kukundi" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "কাৰ্যকৰী সদস্য", "en": "Executive Member" },
+          "name": { "as": "[সদস্যৰ নাম ৩]", "en": "[Member Name 3]" },
+          "village": { "as": "কুকুন্দি", "en": "Kukundi" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "কাৰ্যকৰী সদস্য", "en": "Executive Member" },
+          "name": { "as": "[সদস্যৰ নাম ৪]", "en": "[Member Name 4]" },
+          "village": { "as": "নলবাৰী", "en": "Nalbari" },
+          "phone": ""
+        }
+      ]
+    },
+    {
+      "id": "mela-subcommittee",
+      "title": { "as": "মাঘ মেলা / সভা মহোৎসৱ উদযাপন উপ-সমিতি (২০২৭)", "en": "Magh Mela / Sabha Mahotsav Sub-Committee (2027)" },
+      "subtitle": {
+        "as": "১ মাঘৰ পৰা ৫ মাঘলৈ অনুষ্ঠিত হ’বলগীয়া মহোৎসৱৰ দায়িত্বত থকা উপ-সমিতি",
+        "en": "Sub-committees coordinating rituals, prasad, cultural nights, and hospitality"
+      },
+      "members": [
+        {
+          "role": { "as": "পূজা-পাৰ্বণ ও ধৰ্মীয় উপ-সমিতিৰ আহ্বায়ক", "en": "Convener, Puja & Rituals" },
+          "name": { "as": "[আহ্বায়কৰ নাম]", "en": "[Convener Name]" },
+          "village": { "as": "কুকুন্দি", "en": "Kukundi" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "প্ৰসাদ ও আপ্যায়ন উপ-সমিতিৰ আহ্বায়ক", "en": "Convener, Prasad & Hospitality" },
+          "name": { "as": "[আহ্বায়কৰ নাম]", "en": "[Convener Name]" },
+          "village": { "as": "কুকুন্দি", "en": "Kukundi" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "মঞ্চ ও সাংস্কৃতিক উপ-সমিতিৰ আহ্বায়ক", "en": "Convener, Stage & Cultural" },
+          "name": { "as": "[আহ্বায়কৰ নাম]", "en": "[Convener Name]" },
+          "village": { "as": "কুকুন্দি", "en": "Kukundi" },
+          "phone": ""
+        },
+        {
+          "role": { "as": "স্বেচ্ছাসেৱক ও শৃংখলা উপ-সমিতিৰ আহ্বায়ক", "en": "Convener, Volunteers & Security" },
+          "name": { "as": "[আহ্বায়কৰ নাম]", "en": "[Convener Name]" },
+          "village": { "as": "কুকুন্দি", "en": "Kukundi" },
+          "phone": ""
+        }
+      ]
+    }
+  ]
+}

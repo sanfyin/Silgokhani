@@ -1,0 +1,219 @@
+{
+  "defaultLanguage": "as",
+  "showDonation": false,
+  "siteName": {
+    "as": "শিলগোসাঁনী থান",
+    "en": "Silgokhani Than"
+  },
+  "altNamesNote": {
+    "as": "কুকুন্দি (খুখুন্দি), নলবাৰী • প্ৰচলিত নাম: শিলগোখানি / শিলগোসাঁনী থান",
+    "en": "Kukundi (Khukhundi), Nalbari • Also known as Shilgosani Than / Silgoshani Than"
+  },
+  "tagline": {
+    "as": "মা লক্ষ্মীৰ আশীৰ্বাদ আৰু বাথৌ সমন্বয়ৰ পৱিত্ৰ তীৰ্থস্থান",
+    "en": "Sacred Shrine of Maa Lakshmi & Symbol of Cultural Harmony"
+  },
+  "metaDescription": {
+    "as": "নলবাৰী জিলাৰ কুকুন্দিত অৱস্থিত শিলগোসাঁনী থানৰ ইতিহাস, সমিতি, আলোকচিত্ৰ, মাঘ মেলা আৰু সভা মহোৎসৱৰ তথ্য।",
+    "en": "Official information portal for Silgokhani Than (Shilgosani Than), Kukundi, Nalbari, Assam — history, committee, gallery, and annual Magh Mela (Sabha Mahotsav)."
+  },
+  "nav": {
+    "home": { "as": "মুখ্য পৃষ্ঠা", "en": "Home" },
+    "history": { "as": "ইতিহাস", "en": "History" },
+    "events": { "as": "মাঘ মেলা", "en": "Magh Mela" },
+    "committee": { "as": "সমিতি", "en": "Committee" },
+    "gallery": { "as": "আলোকচিত্ৰ", "en": "Gallery" },
+    "visit": { "as": "যোগাযোগ", "en": "Visit" }
+  },
+  "common": {
+    "upcoming": { "as": "আগন্তুক", "en": "Upcoming" },
+    "past": { "as": "পূৰ্বৱৰ্তী", "en": "Past" },
+    "viewDetails": { "as": "সবিশেষ চাওক", "en": "View Details" },
+    "viewAllEvents": { "as": "সকলো বৰ্ষৰ মেলা চাওক", "en": "View All Yearly Melas" },
+    "viewGallery": { "as": "সম্পূৰ্ণ গেলাৰী চাওক", "en": "Explore Full Gallery" },
+    "readHistory": { "as": "ইতিহাস পঢ়ক", "en": "Read Full History" },
+    "viewCommittee": { "as": "সমিতিৰ সদস্যসকল", "en": "Meet the Committee" },
+    "getDirections": { "as": "দিশনিৰ্দেশনা চাওক", "en": "Get Directions" },
+    "openMap": { "as": "গুগল মেপত খোলক", "en": "Open in Google Maps" },
+    "backToEvents": { "as": "মাঘ মেলা তালিকালৈ উভতি যাওক", "en": "Back to Events Archive" },
+    "placeholderNotice": {
+      "as": "টোকা: এই অংশত কিছু তথ্য সাময়িক স্থানধাৰক (placeholder) হিচাপে ৰখা হৈছে। data/ ফোল্ডাৰৰ JSON ফাইলসমূহ সম্পাদনা কৰি সহজেই আপডেট কৰিব পাৰিব।",
+      "en": "Note: Some details in this section are editable placeholders. Update the JSON files inside the data/ folder to publish confirmed details."
+    },
+    "days": { "as": "দিন", "en": "Days" },
+    "hours": { "as": "ঘণ্টা", "en": "Hours" },
+    "minutes": { "as": "মিনিট", "en": "Mins" },
+    "seconds": { "as": "ছেকেণ্ড", "en": "Secs" },
+    "eventStarted": { "as": "মাঘ মেলা আৰম্ভ হৈছে!", "en": "The Magh Mela has begun!" },
+    "eventConcluded": { "as": "এই বৰ্ষৰ মেলা সমাপ্ত হৈছে", "en": "This year's Mela has concluded" },
+    "close": { "as": "বন্ধ কৰক", "en": "Close" },
+    "prev": { "as": "পূৰ্বৱৰ্তী", "en": "Previous" },
+    "next": { "as": "পৰৱৰ্তী", "en": "Next" },
+    "all": { "as": "সকলো", "en": "All" },
+    "skipToContent": { "as": "মূল বিষয়বস্তুলৈ যাওক", "en": "Skip to content" },
+    "menu": { "as": "মেনু", "en": "Menu" }
+  },
+  "location": {
+    "address": {
+      "as": "ডাঙুৱাপাৰা, কুকুন্দি (খুখুন্দি), পূব নলবাৰী, নলবাৰী জিলা, অসম – ৭৮১৩৪০",
+      "en": "Danguapara, Kukundi (Khukhundi), Pub Nalbari, Nalbari District, Assam – 781340"
+    },
+    "shortAddress": {
+      "as": "কুকুন্দি, নলবাৰী, অসম – ৭৮১৩৪০",
+      "en": "Kukundi, Nalbari, Assam – 781340"
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Silgokhani+Than+Kukundi+Nalbari+Assam+781340",
+    "justdialUrl": "https://www.justdial.com/Nalbari/Silgokhani-Than-Kukundi/9999P3624-3624-240406152019-Y2N8_BZDET",
+    "rating": {
+      "score": { "as": "৪.৫ / ৫", "en": "4.5 / 5" },
+      "source": { "as": "Justdial দৰ্শনাৰ্থী মূল্যাংকন", "en": "Justdial Visitor Rating" }
+    },
+    "howToReach": [
+      {
+        "mode": { "as": "পথেৰে (ৰাস্তা)", "en": "By Road" },
+        "detail": {
+          "as": "নলবাৰী চহৰৰ পৰা পূব নলবাৰী / কুকুন্দি সংযোগী পথেৰে স্থানীয় অটো, ই-ৰিক্সা বা ব্যক্তিগত বাহনেৰে সহজেই থানলৈ আহিব পাৰি।",
+          "en": "Easily accessible from Nalbari town via the Pub Nalbari / Kukundi road by auto-rickshaw, e-rickshaw, or private vehicle."
+        }
+      },
+      {
+        "mode": { "as": "ৰেলপথেৰে", "en": "By Rail" },
+        "detail": {
+          "as": "নিকটতম প্ৰধান ৰেল ষ্টেচন হৈছে নলবাৰী ৰেল ষ্টেচন। ষ্টেচনৰ পৰা পথেৰে থানখনলৈ পোনপটীয়া যোগাযোগ আছে।",
+          "en": "The nearest major railway station is Nalbari Railway Station, well connected to the Than by local road transport."
+        }
+      },
+      {
+        "mode": { "as": "বিমানপথেৰে", "en": "By Air" },
+        "detail": {
+          "as": "নিকটতম বিমানবন্দৰ গুৱাহাটীৰ লোকপ্ৰিয় গোপীনাথ বৰদলৈ আন্তৰ্জাতিক বিমানবন্দৰ (LGBI)।",
+          "en": "The nearest airport is Lokpriya Gopinath Bordoloi International Airport (LGBI), Guwahati."
+        }
+      }
+    ]
+  },
+  "timings": {
+    "heading": { "as": "দৈনন্দিন দৰ্শন ও পূজাৰ সময়", "en": "Daily Darshan & Puja Timings" },
+    "note": {
+      "as": "(সাময়িক সময়সূচী — পৰিচালনা সমিতিৰ সিদ্ধান্ত অনুসৰি পৰিৱৰ্তন হ’ব পাৰে)",
+      "en": "(Tentative schedule — subject to updates by the Management Committee)"
+    },
+    "slots": [
+      {
+        "label": { "as": "প্ৰাতঃ দৰ্শন ও পূজা", "en": "Morning Darshan & Puja" },
+        "time": { "as": "পুৱা ৬:০০ বজাৰ পৰা দুপৰীয়া ১২:০০ বজালৈ", "en": "6:00 AM – 12:00 PM" }
+      },
+      {
+        "label": { "as": "সন্ধিয়া আৰতি ও নাম-প্ৰসঙ্গ", "en": "Evening Aarti & Prayers" },
+        "time": { "as": "সন্ধিয়া ৫:০০ বজাৰ পৰা নিশা ৮:০০ বজালৈ", "en": "5:00 PM – 8:00 PM" }
+      },
+      {
+        "label": { "as": "মাঘ মেলা / বিশেষ তিথি", "en": "Magh Mela / Special Occasions" },
+        "time": { "as": "১–৫ মাঘ (পুৱাৰ পৰা নিশালৈ বিশেষ কাৰ্যসূচী)", "en": "1–5 Magh (Extended full-day programs)" }
+      }
+    ]
+  },
+  "contact": {
+    "heading": { "as": "যোগাযোগৰ তথ্য", "en": "Contact Details" },
+    "phoneLabel": { "as": "দূৰভাষ (সমিতিৰ কাৰ্যালয়)", "en": "Phone (Committee Office)" },
+    "phone": { "as": "+৯১ XXXXX XXXXX (আপডেট কৰা হ’ব)", "en": "+91 XXXXX XXXXX (To be updated)" },
+    "emailLabel": { "as": "ই-মেইল", "en": "Email" },
+    "email": "contact@silgokhanithan.org (to be updated)",
+    "officeNote": {
+      "as": "মাঘ মেলা, পূজা বা সেৱা সম্পৰ্কীয় যিকোনো তথ্যৰ বাবে পৰিচালনা সমিতিৰ লগত যোগাযোগ কৰিবলৈ অনুৰোধ জনোৱা হ’ল।",
+      "en": "For inquiries regarding the annual Magh Mela, daily worship, or community seva, please contact the Management Committee."
+    }
+  },
+  "donation": {
+    "heading": { "as": "সেৱা আৰু অনুদান", "en": "Seva & Donations" },
+    "description": {
+      "as": "থানৰ উন্নয়ন আৰু বাৰ্ষিক সভা মহোৎসৱৰ বাবে আপোনাৰ স্বেচ্ছামূলক বৰঙণি আন্তৰিকতাৰে গ্ৰহণ কৰা হয়।",
+      "en": "Voluntary contributions towards the upkeep of the Than and the annual Sabha Mahotsav are gratefully welcomed."
+    },
+    "upiId": "example@upi",
+    "bankNote": {
+      "as": "চৰকাৰী বেংক / UPI বিৱৰণ সোনকালেই সংযোজন কৰা হ’ব।",
+      "en": "Official bank and UPI details will be published here once approved by the committee."
+    }
+  },
+  "home": {
+    "heroBadge": {
+      "as": "নলবাৰী • ঐতিহ্যমণ্ডিত ধৰ্মীয় ও সাংস্কৃতিক কেন্দ্ৰ",
+      "en": "Nalbari • Historic Sacred & Cultural Centre"
+    },
+    "heroTitle": {
+      "as": "শ্ৰী শ্ৰী শিলগোসাঁনী থান",
+      "en": "Sri Sri Silgokhani Than"
+    },
+    "heroSubtitle": {
+      "as": "মা লক্ষ্মীৰ আশীৰ্বাদ, বাথৌ সমন্বয় আৰু ভক্তপ্ৰাণ ৰাইজৰ অটুট শ্ৰদ্ধাৰ পৱিত্ৰ স্থল — ডাঙুৱাপাৰা, কুকুন্দি, নলবাৰী।",
+      "en": "A sacred sanctuary of Maa Lakshmi, Bodo Bathou harmony, and centuries of living community devotion in Danguapara, Kukundi, Nalbari."
+    },
+    "whatsNextEyebrow": {
+      "as": "পৰৱৰ্তী মুখ্য অনুষ্ঠান • মাঘ মেলা",
+      "en": "WHAT'S COMING NEXT • MAGH MELA"
+    },
+    "whatsNextHeading": {
+      "as": "মাঘ মাহৰ পৱিত্ৰ আৰম্ভণিতে অনুষ্ঠিত হ’ব বাৰ্ষিক সভা মহোৎসৱ",
+      "en": "Annual Five-Day Sabha Mahotsav Begins on 1st Magh"
+    },
+    "highlightsHeading": {
+      "as": "থানখনৰ বৈশিষ্ট্য",
+      "en": "Spirit of Silgokhani Than"
+    },
+    "highlights": [
+      {
+        "icon": "lotus",
+        "title": { "as": "মা লক্ষ্মীৰ শিলৰ মূৰ্তি", "en": "Maa Lakshmi Stone Shrine" },
+        "body": {
+          "as": "লোকবিশ্বাস অনুসৰি শিলৰ ৰূপত মা লক্ষ্মী দেৱীৰ আবিৰ্ভাৱ হোৱা এই পৱিত্ৰ স্থল ভক্তসকলৰ আস্থাৰ কেন্দ্ৰ।",
+          "en": "Rooted in oral legend of a sacred stone idol of Maa Lakshmi spontaneously revered by a cow offering milk."
+        }
+      },
+      {
+        "icon": "harmony",
+        "title": { "as": "হিন্দু ও বাথৌ সমন্বয়", "en": "Assamese–Bodo Harmony" },
+        "body": {
+          "as": "একেটা চৌহদতে মা লক্ষ্মী মন্দিৰ আৰু বড়ো সমাজৰ পৱিত্ৰ বাথৌ মন্দিৰে সামাজিক সম্প্ৰীতিৰ অনুপম নিদৰ্শন দাঙি ধৰিছে।",
+          "en": "Sri Sri Maa Lakshmi Temple and a traditional Bodo Bathou Temple stand side-by-side in enduring unity."
+        }
+      },
+      {
+        "icon": "diya",
+        "title": { "as": "৫ দিনীয়া মাঘ মেলা", "en": "5-Day Magh Mela" },
+        "body": {
+          "as": "প্ৰতিবছৰে ১ মাঘৰ পৰা ৫ মাঘলৈ ঊষা কীৰ্তন, নাম-প্ৰসঙ্গ, ভাগৱত পাঠ আৰু লোক-সংস্কৃতিৰ মেলা অনুষ্ঠিত হয়।",
+          "en": "Held every year from 1st to 5th Magh with Kirtan, Bhagawat Path, prayers, and vibrant folk performances."
+        }
+      }
+    ],
+    "historyPreviewHeading": {
+      "as": "থানখনৰ পৱিত্ৰ ইতিহাস ও কিংবদন্তি",
+      "en": "Sacred Heritage & Legend"
+    },
+    "historyPreviewBody": {
+      "as": "‘শিল’ অৰ্থাৎ পাথৰ আৰু ‘গোসাঁনী’ অৰ্থাৎ দেৱী — এই দুই শব্দৰ সংমিশ্ৰণতেই শিলগোসাঁনী নামৰ উৎপত্তি। মাঘ বিহুৰ সময়ত হাজাৰ হাজাৰ ভক্তৰ সমাগমেৰে মুখৰিত হৈ উঠে কুকুন্দিৰ এই পৱিত্ৰ প্ৰাংগণ।",
+      "en": "Derived from 'Shil' (stone) and 'Gosani' (goddess), Silgokhani Than carries a deeply loved legend of devotion and stands as a living bridge between Assamese and Bodo cultural traditions."
+    },
+    "galleryPreviewHeading": {
+      "as": "থানৰ আলোকচিত্ৰ",
+      "en": "Glimpses of the Than"
+    }
+  },
+  "footer": {
+    "aboutText": {
+      "as": "ডাঙুৱাপাৰা, কুকুন্দি (নলবাৰী)স্থিত শিলগোসাঁনী থানৰ ইতিহাস, বাৰ্ষিক মাঘ মেলা আৰু সমাজিক কাৰ্যসূচীৰ তথ্য প্ৰচাৰৰ উদ্দেশ্যে নিৰ্মিত এই ৱেবছাইট।",
+      "en": "A community information portal dedicated to the heritage, annual Magh Mela (Sabha Mahotsav), and cultural unity of Silgokhani Than, Kukundi, Nalbari."
+    },
+    "quickLinksTitle": { "as": "প্ৰয়োজনীয় লিংক", "en": "Quick Links" },
+    "visitTitle": { "as": "ঠিকনা ও মূল্যাংকন", "en": "Location & Rating" },
+    "copyright": {
+      "as": "© ২০২৬ শিলগোসাঁনী থান পৰিচালনা সমিতি • সৰ্বস্বত্ব সংৰক্ষিত",
+      "en": "© 2026 Silgokhani Than Management Committee • All rights reserved"
+    },
+    "creditNote": {
+      "as": "তথ্য আপডেট কৰিবলৈ data/ ফোল্ডাৰৰ JSON ফাইল ব্যৱহাৰ কৰা হয়।",
+      "en": "Powered by editable bilingual JSON data files."
+    }
+  }
+}

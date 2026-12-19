@@ -1,0 +1,123 @@
+{
+  "pageTitle": {
+    "as": "আলোকচিত্ৰ গেলাৰী",
+    "en": "Photo Gallery"
+  },
+  "pageSubtitle": {
+    "as": "শিলগোসাঁনী থানৰ মন্দিৰ প্ৰাংগণ, প্ৰাকৃতিক সৌন্দৰ্য, বাথৌ সমন্বয় আৰু মাঘ মেলাৰ প্ৰতীকী আলোকচিত্ৰ।",
+    "en": "Photographs of Silgokhani Than's serene grounds alongside symbolic artwork for Maa Lakshmi, Bathou harmony, and Magh Mela."
+  },
+  "categories": [
+    { "id": "all", "label": { "as": "সকলো", "en": "All" } },
+    { "id": "temple", "label": { "as": "মন্দিৰ প্ৰাংগণ", "en": "Temple Grounds" } },
+    { "id": "heritage", "label": { "as": "ঐতিহ্য ও সমন্বয়", "en": "Heritage & Harmony" } },
+    { "id": "mela", "label": { "as": "মাঘ মেলা", "en": "Magh Mela" } }
+  ],
+  "items": [
+    {
+      "id": "than-golden-hour",
+      "src": "images/silgokhani-than-kukundi-nalbari-temples-eIhhQ2sGfH.jpg",
+      "category": "temple",
+      "objectPosition": "center center",
+      "title": {
+        "as": "সন্ধিয়াৰ স্নিগ্ধ আকাশৰ তলত শিলগোসাঁনী থান",
+        "en": "Silgokhani Than at Golden Hour"
+      },
+      "caption": {
+        "as": "ডাঙুৱাপাৰা, কুকুন্দিৰ শিলগোসাঁনী থানৰ মূল মন্দিৰ আৰু নামঘৰ/সভামণ্ডপৰ মনোৰম প্ৰতিফলন।",
+        "en": "Serene reflection of the main temple shikhara and open Sabha Mandap framed by ancient green trees."
+      },
+      "credit": { "as": "প্ৰকৃত আলোকচিত্ৰ (স্থানীয় সংগ্ৰহ)", "en": "Real photograph (local collection)" }
+    },
+    {
+      "id": "than-mandap-courtyard",
+      "src": "images/silgokhani-than-kukundi-nalbari-temples-7dM16aemwL.jpg",
+      "category": "temple",
+      "objectPosition": "left center",
+      "title": {
+        "as": "মূল মন্দিৰ আৰু সভামণ্ডপৰ প্ৰাংগণ",
+        "en": "Main Shrine & Sabha Mandap Courtyard"
+      },
+      "caption": {
+        "as": "গেৰুৱা-গোলাপী পদুম খোদিত মন্দিৰৰ দেৱাল, ৰঙীণ পেভাৰ চৌহদ আৰু ভক্তসকলৰ সমাগমস্থল সভামণ্ডপ।",
+        "en": "Saffron-and-pink temple facade with lotus reliefs beside the spacious community prayer pavilion."
+      },
+      "credit": { "as": "প্ৰকৃত আলোকচিত্ৰ (স্থানীয় সংগ্ৰহ)", "en": "Real photograph (local collection)" }
+    },
+    {
+      "id": "than-three-spires",
+      "src": "images/silgokhani-than-kukundi-nalbari-temples-ES3Y6f9CiQ.avif",
+      "category": "temple",
+      "objectPosition": "center center",
+      "title": {
+        "as": "তিনিচূড়াযুক্ত মূল শিখৰৰ দৃশ্য",
+        "en": "Symmetrical Three-Spired Shikhara"
+      },
+      "caption": {
+        "as": "নীলা আকাশ আৰু সেউজ গছ-গছনিৰ মাজত উজ্জ্বলি থকা শিলগোসাঁনী থানৰ অপূৰ্ব স্থাপত্য।",
+        "en": "The octagonal temple architecture crowned by three spires standing amidst lush greenery in Nalbari."
+      },
+      "credit": { "as": "প্ৰকৃত আলোকচিত্ৰ (স্থানীয় সংগ্ৰহ)", "en": "Real photograph (local collection)" }
+    },
+    {
+      "id": "than-reflection",
+      "src": "images/silgokhani-than-kukundi-nalbari-temples-TGIozzeMMa.avif",
+      "category": "temple",
+      "objectPosition": "center center",
+      "title": {
+        "as": "বৰষুণ-সিক্ত চৌহদত মন্দিৰৰ প্ৰতিবিম্ব",
+        "en": "Temple Reflection After Rain"
+      },
+      "caption": {
+        "as": "বৰষুণৰ পাছত থানৰ হালধীয়া-ৰঙা চৌহদত প্ৰতিফলিত হোৱা শিলগোসাঁনী মন্দিৰৰ শান্ত-সমাহিত ৰূপ।",
+        "en": "Low-angle reflection of the saffron walls and spire across the glistening wet temple courtyard."
+      },
+      "credit": { "as": "প্ৰকৃত আলোকচিত্ৰ (স্থানীয় সংগ্ৰহ)", "en": "Real photograph (local collection)" }
+    },
+    {
+      "id": "magh-mela-illustration",
+      "src": "assets/images/magh-mela.jpg",
+      "category": "mela",
+      "objectPosition": "center center",
+      "title": {
+        "as": "মাঘ মেলা / সভা মহোৎসৱ (প্ৰতীকী চিত্ৰ)",
+        "en": "Magh Mela / Sabha Mahotsav (Illustration)"
+      },
+      "caption": {
+        "as": "১ মাঘৰ পৰা ৫ মাঘলৈ অনুষ্ঠিত বাৰ্ষিক সভা মহোৎসৱৰ প্ৰতীকী দৃশ্য। প্ৰকৃত মেলাৰ ফটো পাছত যোগ কৰা হ’ব।",
+        "en": "Symbolic depiction of the annual 1–5 Magh celebration. Real festival photos can be added via data/gallery.json."
+      },
+      "credit": { "as": "প্ৰতীকী চিত্ৰণ", "en": "Illustrative artwork" }
+    },
+    {
+      "id": "lakshmi-motif-illustration",
+      "src": "assets/images/lakshmi-symbol.jpg",
+      "category": "heritage",
+      "objectPosition": "center center",
+      "title": {
+        "as": "মা লক্ষ্মীৰ আৰাধনা (প্ৰতীকী চিত্ৰ)",
+        "en": "Maa Lakshmi Devotion (Illustration)"
+      },
+      "caption": {
+        "as": "থানৰ পৱিত্ৰ শিলৰ মূৰ্তি আৰু মা লক্ষ্মী পূজাৰ কলহ, পদুম আৰু চাকিৰ ভক্তিমূলক প্ৰতীক।",
+        "en": "Devotional symbol honoring the sacred stone idol legend of Sri Sri Maa Lakshmi at Silgokhani Than."
+      },
+      "credit": { "as": "প্ৰতীকী চিত্ৰণ", "en": "Illustrative artwork" }
+    },
+    {
+      "id": "bathou-harmony-illustration",
+      "src": "assets/images/bathou-harmony.jpg",
+      "category": "heritage",
+      "objectPosition": "center center",
+      "title": {
+        "as": "বাথৌ মন্দিৰ ও সমন্বয় (প্ৰতীকী চিত্ৰ)",
+        "en": "Bathou Altar & Harmony (Illustration)"
+      },
+      "caption": {
+        "as": "বড়ো সমাজৰ পৱিত্ৰ সিজু-বাথৌ উপাসনাৰ প্ৰতীকী চিত্ৰ — অসমীয়া ও বড়ো সম্প্ৰীতিৰ অনুপম নিদৰ্শন।",
+        "en": "Illustrative tribute to the Bodo Bathou altar located alongside Maa Lakshmi's temple on the sacred grounds."
+      },
+      "credit": { "as": "প্ৰতীকী চিত্ৰণ", "en": "Illustrative artwork" }
+    }
+  ]
+}

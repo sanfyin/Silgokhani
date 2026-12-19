@@ -1,0 +1,140 @@
+{
+  "pageTitle": {
+    "as": "থানখনৰ ইতিহাস আৰু ঐতিহ্য",
+    "en": "History & Sacred Heritage"
+  },
+  "pageSubtitle": {
+    "as": "শিলগোসাঁনী থানৰ নামকৰণ, লোকবিশ্বাস, মা লক্ষ্মী ও বাথৌ সমন্বয় আৰু সামাজিক অৱদান।",
+    "en": "Discover the oral legend of Maa Lakshmi, the origin of the name, religious harmony with Bodo Bathou traditions, and community legacy."
+  },
+  "heroImage": "images/silgokhani-than-kukundi-nalbari-temples-ES3Y6f9CiQ.avif",
+  "heroCaption": {
+    "as": "শিলগোসাঁনী থানৰ মূল মন্দিৰ আৰু চাৰিসীমাৰ মনোৰম দৃশ্য",
+    "en": "The sacred three-spired main temple of Silgokhani Than framed by ancient trees"
+  },
+  "sections": [
+    {
+      "id": "origin",
+      "eyebrow": { "as": "নামকৰণ ও কিংবদন্তি", "en": "Origin & Legend" },
+      "title": {
+        "as": "মা লক্ষ্মীৰ শিলৰ মূৰ্তি আৰু গো-দুগ্ধ অৰ্পণৰ জনশ্ৰুতি",
+        "en": "The Stone Idol of Maa Lakshmi & the Sacred Cow Legend"
+      },
+      "image": "assets/images/lakshmi-symbol.jpg",
+      "imageAlt": {
+        "as": "মা লক্ষ্মী পূজাৰ কলহ, পদুম আৰু চাকিৰ প্ৰতীকী চিত্ৰ",
+        "en": "Symbolic devotional artwork of Maa Lakshmi kalash, lotus flowers, and glowing earthen lamps"
+      },
+      "paragraphs": [
+        {
+          "as": "নলবাৰী জিলাৰ পূব নলবাৰী অঞ্চলৰ কুকুন্দি (খুখুন্দি)ৰ ডাঙুৱাপাৰাত অৱস্থিত শিলগোসাঁনী থান এক অত্যন্ত শ্ৰদ্ধাৰ আৰু প্ৰাচীন ধৰ্মীয় স্থল। লোকবিশ্বাস অনুসৰি, পূৰ্বে এই ঠাইত শ্ৰী শ্ৰী মা লক্ষ্মী দেৱীৰ এক শিলৰ মূৰ্তি আবিষ্কৃত হৈছিল।",
+          "en": "Located in Danguapara, Kukundi (Khukhundi) under the Pub Nalbari block of Nalbari district, Silgokhani Than (Shilgosani Than) is one of the region's most revered spiritual sanctuaries. According to longstanding oral tradition, a sacred stone idol of Sri Sri Maa Lakshmi was discovered at this very spot."
+        },
+        {
+          "as": "জনশ্ৰুতি মতে, মূৰ্তিটো আবিষ্কাৰ হোৱাৰ পূৰ্বে এজনী গাই গৰুৱে প্ৰতিদিনে সেই পৱিত্ৰ শিলটোলৈ আহি নিজে নিজে গাখীৰ ঢালি সেৱা জনাইছিল। পাছলৈ স্থানীয় ৰাইজে এই অলৌকিক দৃশ্য প্ৰত্যক্ষ কৰি তাত ভক্তিভাৱে পূজা-অৰ্চনা আৰম্ভ কৰে।",
+          "en": "Local folklore recounts that before the shrine was formally built, a cow would spontaneously visit the sacred stone every day and offer its milk in devotion. Witnessing this, the local villagers began revering the spot with daily worship and seasonal prayers."
+        },
+        {
+          "as": "‘শিল’ অৰ্থাৎ পাথৰ আৰু ‘গোসাঁনী’ অৰ্থাৎ দেৱী — শিলৰ মূৰ্তি হিচাপে দেৱীৰ আৱিৰ্ভাৱ হোৱা বাবেই এই থানখনক ‘শিলগোসাঁনী থান’ (বা শিলগোখানি থান) বুলি জনা যায়।",
+          "en": "In Assamese, 'Shil' means stone and 'Gosani' means goddess — hence the name Shilgosani Than (commonly rendered in English as Silgokhani Than)."
+        }
+      ]
+    },
+    {
+      "id": "harmony",
+      "eyebrow": { "as": "সামাজিক সম্প্ৰীতি", "en": "Cultural & Religious Harmony" },
+      "title": {
+        "as": "মা লক্ষ্মী মন্দিৰ আৰু বড়ো বাথৌ মন্দিৰৰ অনন্য সমন্বয়",
+        "en": "Living Harmony Between Maa Lakshmi & Bodo Bathou Traditions"
+      },
+      "image": "assets/images/bathou-harmony.jpg",
+      "imageAlt": {
+        "as": "বড়ো বাথৌ পূজাৰ পৱিত্ৰ সিজু গছ আৰু চাকি",
+        "en": "Peaceful depiction of a traditional Bodo Bathou Sijou altar bathed in morning sunlight"
+      },
+      "paragraphs": [
+        {
+          "as": "শিলগোসাঁনী থানৰ অন্যতম মহান বৈশিষ্ট্য হ’ল ইয়াৰ ধৰ্মীয় আৰু জনগোষ্ঠীয় সম্প্ৰীতি। একেটা পৱিত্ৰ চৌহদতে শ্ৰী শ্ৰী মা লক্ষ্মী দেৱীৰ মন্দিৰৰ কাষতে বড়ো জনগোষ্ঠীৰ লোকসকলৰ পৱিত্ৰ ‘বাথৌ মন্দিৰ’ অৱস্থিত।",
+          "en": "One of the defining hallmarks of Silgokhani Than is its enduring symbol of ethnic and religious unity. Alongside the Sri Sri Maa Lakshmi Temple, the sacred grounds also house a traditional Bathou Temple revered by the indigenous Bodo community."
+        },
+        {
+          "as": "বৃহত্তৰ অসমীয়া আৰু বড়ো সংস্কৃতিৰ এই সহাৱস্থানে যুগ যুগ ধৰি অঞ্চলটোত শান্তি, ভাতৃত্ববোধ আৰু পাৰস্পৰিক শ্ৰদ্ধাৰ বাৰ্তা বিলাই আহিছে। বিশেষকৈ মাঘ মাহৰ সভা মহোৎসৱত উভয় সম্প্ৰদায়ৰ লোকসকলে একেলগে উৎসৱমুখৰ পৰিৱেশ গঢ়ি তোলে।",
+          "en": "This coexistence reflects centuries of mutual respect between Assamese-speaking and Bodo communities in lower Assam. During the annual Magh Mela, both communities participate together in prayers, folk music, and cultural performances."
+        }
+      ]
+    }
+  ],
+  "timelineHeading": {
+    "as": "ঐতিহ্য আৰু বিকাশৰ যাত্ৰা",
+    "en": "Journey of Heritage & Community"
+  },
+  "timeline": [
+    {
+      "period": { "as": "প্ৰাচীন লোকপৰম্পৰা", "en": "Ancient Oral Tradition" },
+      "title": { "as": "মা লক্ষ্মীৰ শিলৰ আবিৰ্ভাৱ", "en": "Discovery of the Sacred Stone" },
+      "description": {
+        "as": "কিংবদন্তি অনুসৰি ডাঙুৱাপাৰা-কুকুন্দিৰ এই পৱিত্ৰ স্থলত মা লক্ষ্মীৰ শিলৰ মূৰ্তি আবিষ্কৃত হয় আৰু থলুৱা ভক্তপ্ৰাণ ৰাইজে সেৱা-পূজা আৰম্ভ কৰে।",
+        "en": "Per local legend, the sacred stone image of Maa Lakshmi was discovered at Danguapara-Kukundi and venerated by generations of nearby villagers."
+      }
+    },
+    {
+      "period": { "as": "সমন্বয়ৰ পৰম্পৰা", "en": "Living Synthesis" },
+      "title": { "as": "বাথৌ মন্দিৰ আৰু সহাৱস্থান", "en": "Bathou Sanctuary & Shared Worship" },
+      "description": {
+        "as": "অসমীয়া আৰু বড়ো সম্প্ৰদায়ৰ মিলনস্থল হিচাপে একে প্ৰাংগণতে বাথৌ উপাসনাৰো স্থাপন আৰু সংৰক্ষণ।",
+        "en": "Establishment and preservation of the Bathou worship space beside the Lakshmi temple, embodying shared spiritual roots."
+      }
+    },
+    {
+      "period": { "as": "১৯৬১", "en": "1961" },
+      "title": { "as": "শৈক্ষিক আৰু সামাজিক বিকাশ", "en": "Educational & Civic Growth" },
+      "description": {
+        "as": "থানৰ নাম অনুসৰি নিকটৱৰ্তী ‘শিলগোসাঁনী থান এম ই স্কুল’ স্থাপনৰ লগতে অঞ্চলটোত শৈক্ষিক ও সাংস্কৃতিক জাগৰণৰ সূচনা হয়।",
+        "en": "Nearby Silgoshani Than ME School was established under the Pub Nalbari block, deepening the shrine's link with community education."
+      }
+    },
+    {
+      "period": { "as": "প্ৰতিবছৰে মাঘ মাহ", "en": "Every Magh (Mid-January)" },
+      "title": { "as": "বাৰ্ষিক সভা মহোৎসৱ (মাঘ মেলা)", "en": "Annual Sabha Mahotsav (Magh Mela)" },
+      "description": {
+        "as": "১ মাঘৰ পৰা ৫ মাঘলৈ পাঁচদিনীয়াকৈ ঊষা কীৰ্তন, ভাগৱত পাঠ, ধৰ্মধ্বজা উত্তোলন, নাম-প্ৰসঙ্গ আৰু সাংস্কৃতিক অনুষ্ঠানেৰে সভা মহোৎসৱ উদযাপিত হয়।",
+        "en": "A grand 5-day festival from 1st to 5th Magh drawing thousands of devotees from across Assam for prayers, scripture reading, and folk culture."
+      }
+    },
+    {
+      "period": { "as": "বৰ্তমান", "en": "Present Day" },
+      "title": { "as": "সাহিত্য, সংস্কৃতি আৰু পৰম্পৰা", "en": "Culture, Literature & Continuity" },
+      "description": {
+        "as": "শিলগোসাঁনী থান পৰিচালনা সমিতি আৰু ‘শিলগোসাঁনী থান শাখা সাহিত্য সভা’ৰ দৰে অনুষ্ঠানৰ জৰিয়তে ধৰ্মীয়, সামাজিক ও সাহিত্যিক কাৰ্যসূচী অব্যাহত আছে।",
+        "en": "Alongside the Management Committee, the Silgokhani Than Sakha Sahitya Sabha nurtures literary, educational, and social initiatives in the region."
+      }
+    }
+  ],
+  "communityHeading": {
+    "as": "সংশ্লিষ্ট সামাজিক ও সাহিত্যিক অনুষ্ঠান",
+    "en": "Associated Community Institutions"
+  },
+  "communityItems": [
+    {
+      "title": { "as": "শিলগোসাঁনী থান পৰিচালনা সমিতি", "en": "Silgokhani Than Management Committee" },
+      "detail": {
+        "as": "থানৰ দৈনন্দিন পূজা-সেৱা, উন্নয়নমূলক কাম-কাজ আৰু বাৰ্ষিক সভা মহোৎসৱ সুচাৰুৰূপে পৰিচালনা কৰা মুখ্য সমিতি।",
+        "en": "The central governing body overseeing daily worship, temple upkeep, and the annual Sabha Mahotsav."
+      }
+    },
+    {
+      "title": { "as": "শিলগোসাঁনী থান শাখা সাহিত্য সভা", "en": "Silgokhani Than Sakha Sahitya Sabha" },
+      "detail": {
+        "as": "অসমীয়া ভাষা-সাহিত্য আৰু নৱপ্ৰজন্মৰ সাংস্কৃতিক বিকাশৰ বাবে সক্রিয় স্থানীয় শাখা অনুষ্ঠান।",
+        "en": "An active local literary branch fostering Assamese literature, youth expression, and community dialogue."
+      }
+    },
+    {
+      "title": { "as": "শিলগোসাঁনী থান এম ই স্কুল (স্থাপিত ১৯৬১)", "en": "Silgoshani Than ME School (Est. 1961)" },
+      "detail": {
+        "as": "থানৰ পৱিত্ৰ নামেৰে নামাকৰণ কৰা নিকটৱৰ্তী ঐতিহ্যমণ্ডিত বিদ্যালয় যিয়ে অঞ্চলটোত শিক্ষাপ্ৰসাৰত গুৰুত্বপূৰ্ণ অৱদান আগবঢ়াইছে।",
+        "en": "A historic nearby school carrying the shrine's name and serving rural education in Pub Nalbari since 1961."
+      }
+    }
+  ]
+}

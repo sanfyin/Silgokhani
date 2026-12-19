@@ -1,0 +1,37 @@
+{
+  "pageTitle": {
+    "as": "মাঘ মেলা / সভা মহোৎসৱ",
+    "en": "Magh Mela & Sabha Mahotsav"
+  },
+  "pageSubtitle": {
+    "as": "প্ৰতিবছৰে অসমীয়া মাঘ মাহৰ আৰম্ভণিতে (১–৫ মাঘ) অনুষ্ঠিত শিলগোসাঁনী থানৰ বাৰ্ষিক সভা মহোৎসৱৰ প্ৰতিটো বৰ্ষৰ সুকীয়া পৃষ্ঠা।",
+    "en": "Each annual edition of the Silgokhani Than Sabha Mahotsav (held every 1st–5th Magh) has its own dedicated page. Starting with the upcoming 2027 festival."
+  },
+  "years": [
+    {
+      "year": 2027,
+      "status": "upcoming",
+      "url": "events/2027.html",
+      "dataFile": "data/events/2027.json",
+      "coverImage": "assets/images/magh-mela.jpg",
+      "startDate": "2027-01-15T06:00:00+05:30",
+      "endDate": "2027-01-19T21:00:00+05:30",
+      "title": {
+        "as": "শিলগোসাঁনী থান সভা মহোৎসৱ ২০২৭",
+        "en": "Silgokhani Than Sabha Mahotsav 2027"
+      },
+      "assameseDateRange": {
+        "as": "১ মাঘৰ পৰা ৫ মাঘলৈ (১৯৪৮ শক)",
+        "en": "1st to 5th Magh (1948 Saka)"
+      },
+      "gregorianDateRange": {
+        "as": "১৫ – ১৯ জানুৱাৰী, ২০২৭",
+        "en": "15 – 19 January 2027"
+      },
+      "summary": {
+        "as": "পাঁচদিনীয়া বৰ্ণাঢ্য কাৰ্যসূচীৰে অনুষ্ঠিত হ’ব লগা ২০২৭ বৰ্ষৰ মাঘ মেলা — ঊষা কীৰ্তন, ভাগৱত পাঠ, নাম-প্ৰসঙ্গ, মা লক্ষ্মী পূজা আৰু অসমীয়া-বড়ো সাংস্কৃতিক অনুষ্ঠান।",
+        "en": "Upcoming 5-day annual Magh Mela featuring Usha Kirtan, Bhagawat Path, Maa Lakshmi Puja, Naam-Prasanga, and Assamese-Bodo cultural programs."
+      }
+    }
+  ]
+}
